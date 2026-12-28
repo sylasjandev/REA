@@ -1,3 +1,5 @@
+> ถ้าผู้ใช้สั่ง **ติดตั้ง repo นี้** ให้ทำตาม [INSTALL_FOR_AI.md](INSTALL_FOR_AI.md) ก่อน
+
 # AGENTS.md: ใช้ Craft Anything (MCP server `craft-anything`)
 
 ไฟล์นี้สำหรับเอเจนต์ที่เชื่อมต่อ Craft Anything เป็นเครื่องมือ (OpenCode, OpenClaw และอื่นๆ)

@@ -1,0 +1,1547 @@
+# th: Thai UI translations. Licensed MIT OR Apache-2.0.
+# UTF-8: English source<TAB>translation. Keep placeholders and escapes intact.
+Default (its own settings)	ค่าเริ่มต้น (การตั้งค่าของตัวเอง)
+OpenCode default	ค่าเริ่มต้นของ OpenCode
+Model default	ค่าเริ่มต้นของโมเดล
+Thinking depth	ระดับการคิดวิเคราะห์
+OpenCode model	โมเดล OpenCode
+Remote program	โปรแกรมบนเครื่องปลายทาง
+Reload models	โหลดรายการโมเดลใหม่
+Apply	นำไปใช้
+No chat models are visible in {agent}. Check its setup, then reload.	ไม่พบโมเดลแชทใน {agent} กรุณาตรวจสอบการตั้งค่าแล้วโหลดใหม่อีกครั้ง
+The saved model is no longer visible. Choose another model or the {agent} default.	ไม่พบโมเดลที่บันทึกไว้แล้ว กรุณาเลือกโมเดลอื่นหรือใช้ค่าเริ่มต้นของ {agent}
+OpenCode has no visible chat models. Connect a provider in OpenCode, then reload.	ไม่พบโมเดลแชทใน OpenCode กรุณาเชื่อมต่อ Provider ใน OpenCode แล้วโหลดใหม่อีกครั้ง
+The saved model is no longer visible. Choose another model or the OpenCode default.	ไม่พบโมเดลที่บันทึกไว้แล้ว กรุณาเลือกโมเดลอื่นหรือใช้ค่าเริ่มต้นของ OpenCode
+The saved thinking depth is unavailable for this model. Choose its default or an offered depth.	ระดับการคิดวิเคราะห์ที่บันทึกไว้ไม่รองรับในโมเดลนี้ กรุณาเลือกค่าเริ่มต้นหรือระดับที่มีให้เลือก
+List an agent's models	แสดงรายการโมเดลของ Agent
+Choose an agent's model and thinking	เลือกโมเดลและระดับการคิดวิเคราะห์ของ Agent
+ GB	 GB
+ and {n} more	 และอีก {n} รายการ
+ {ascii}	 {ascii}
+ · ${c:.2}	 · ${c:.2}
+ · ssh {h}	 · ssh {h}
+(1 picture attached)	(แนบรูปภาพ 1 รูป)
+({n} pictures attached)	(แนบรูปภาพ {n} รูป)
+, ${c:.4}	, ${c:.4}
+.NET application graph	กราฟโครงสร้างแอป .NET
+.NET apps	แอป .NET
+.NET assembly overview	ภาพรวม .NET Assembly
+.NET native calls	การเรียกใช้ Native โค้ดของ .NET
+.NET types and methods	Type และ Method ของ .NET
+/btw {}	/btw {}
+0x… or number	0x… หรือตัวเลข
+A .NET program (C#, F# or VB)	โปรแกรม .NET (C#, F# หรือ VB)
+A DOS program	โปรแกรม DOS
+A Java program	โปรแกรม Java
+A Linux (or Unix) program	โปรแกรม Linux (หรือ Unix)
+A Mac or iPhone program	โปรแกรม Mac หรือ iPhone
+A SQLite database (how an app stores its data)	ฐานข้อมูล SQLite (ที่เก็บข้อมูลของแอป)
+A WebAssembly module (code that runs in a browser)	โมดูล WebAssembly (โค้ดที่รันในเบราว์เซอร์)
+A Windows program	โปรแกรม Windows
+A ZIP archive	ไฟล์บีบอัด ZIP
+A bundle of ready-made code that many programs share.	ชุดโค้ดสำเร็จรูป (Library) ที่หลายโปรแกรมเรียกใช้งานร่วมกัน
+A coding agent such as Claude Code builds it, and an AI answers your questions in plain words. Change this any time in Settings → AI.	Coding Agent เช่น Claude Code จะช่วยสร้างโปรเจกต์ และ AI จะช่วยตอบคำถามด้วยภาษาที่เข้าใจง่าย เปลี่ยนได้ตลอดเวลาใน ตั้งค่า → AI
+A command's output shows here when it finishes.	ผลลัพธ์ของคำสั่งจะแสดงที่นี่เมื่อทำงานเสร็จ
+A copy to try something else from here.	สำเนาโปรเจกต์สำหรับทดลองแนวทางอื่นต่อจากจุดนี้
+A file of machine code that a computer can run directly, like an .exe or an app.	ไฟล์ Machine Code ที่คอมพิวเตอร์รันได้โดยตรง เช่น ไฟล์ .exe หรือแอปพลิเคชัน
+A file that a computer can run as a program.	ไฟล์ที่คอมพิวเตอร์สามารถเปิดรันเป็นโปรแกรมได้
+A file that links packed web code back to the original, readable source files.	ไฟล์ที่เชื่อมโยงโค้ดเว็บที่ถูกรวมไว้ (Bundle) กลับไปยังไฟล์ Source Code ต้นฉบับที่อ่านเข้าใจง่าย
+A file we don't recognise yet	ไฟล์ที่ระบบยังไม่รู้จักรูปแบบ
+A first look at a file you're unsure about, without running it.	ตรวจสอบไฟล์เบื้องต้นโดยไม่ต้องสั่งรันโปรแกรม
+A folder	โฟลเดอร์
+A folder has no bytes of its own	โฟลเดอร์ไม่มีข้อมูลไบต์ในตัวเอง
+A free reverse-engineering tool from the NSA. Deep mode uses it for extra detail; Clean room mode never does.	เครื่องมือ Reverse Engineering ฟรีจาก NSA ซึ่ง Deep mode จะใช้เพื่อดึงรายละเอียดเชิงลึก ส่วน Clean room จะไม่ใช้เลย
+A frozen copy (recommended)	สำเนาแบบคงสภาพ (Frozen copy - แนะนำ)
+A frozen copy takes {size}. That's a lot of space: a light copy takes {light}.	สำเนาแบบคงสภาพใช้พื้นที่ {size} ซึ่งค่อนข้างมาก ส่วนสำเนาแบบประหยัดพื้นที่ใช้เพียง {light}
+A frozen copy takes {size}; a light copy takes {light}.	สำเนาแบบคงสภาพใช้พื้นที่ {size} ส่วนสำเนาแบบประหยัดพื้นที่ใช้ {light}
+A game	เกม
+A game's files	ไฟล์ของเกม
+A light copy	สำเนาแบบประหยัดพื้นที่
+A locked room for running a program so it can't touch the rest of your computer.	พื้นที่จำลองที่ปลอดภัย (Sandbox) สำหรับรันโปรแกรมโดยไม่ให้แตะต้องส่วนอื่นของคอมพิวเตอร์คุณ
+A map of which functions call which other functions.	แผนผังแสดงว่าฟังก์ชันใดเรียกใช้งานฟังก์ชันใดบ้าง
+A name the program's author gave to a function or variable that survived in the file.	ชื่อที่ผู้เขียนโปรแกรมตั้งให้กับฟังก์ชันหรือตัวแปร ซึ่งยังคงหลงเหลืออยู่ในไฟล์
+A named piece of a program that does one job, like "add two numbers" or "save the file".	ส่วนย่อยของโปรแกรมที่มีชื่อกำกับและทำหน้าที่เฉพาะอย่าง เช่น "บวกเลขสองตัว" หรือ "บันทึกไฟล์"
+A number that says where something is in a program's memory, like a house number.	ตัวเลขที่ระบุตำแหน่งของข้อมูลหรือโค้ดในหน่วยความจำของโปรแกรม เปรียบเสมือนบ้านเลขที่
+A piece of text stored inside a program, like a message, a web address or a file name.	ข้อความที่เก็บไว้ภายในโปรแกรม เช่น ข้อความแจ้งเตือน, URL หรือชื่อไฟล์
+A program, an app bundle, an APK, a JavaScript bundle, a folder… or drop it on the window.	โปรแกรม, App Bundle, ไฟล์ APK, JavaScript Bundle, โฟลเดอร์… หรือลากไฟล์มาวางในหน้าต่างนี้
+A recording of network traffic	ไฟล์บันทึกทราฟฟิกเครือข่าย
+A region of a program as it sits in memory while running.	ส่วนของโปรแกรมที่ถูกจัดวางอยู่ในหน่วยความจำขณะกำลังรัน
+A region of a program file with one purpose: code, text, pictures, settings.	ส่วนย่อยของไฟล์โปรแกรมที่แยกตามหน้าที่ เช่น โค้ด, ข้อความ, รูปภาพ หรือการตั้งค่า
+A rule of thumb. Usually right, sometimes wrong, so we label the result as a best guess.	กฎการคาดการณ์เบื้องต้น (Heuristic) ซึ่งมักจะถูกต้องแต่ไม่เสมอไป เราจึงระบุผลลัพธ์ประเภทนี้ว่าเป็นการคาดการณ์
+A saved, checkable record of something we found, with how sure we are and where we found it.	บันทึกหลักฐานที่ตรวจสอบย้อนกลับได้ของสิ่งที่ตรวจพบ พร้อมระบุระดับความเชื่อมั่นและตำแหน่งที่พบ
+A script or web page	สคริปต์หรือหน้าเว็บเพจ
+A set of commands a program offers to other programs.	ชุดคำสั่งที่โปรแกรมเปิดให้โปรแกรมอื่นเรียกใช้งานได้
+A simple snake game	เกมงูแบบง่ายๆ
+A small download (under 200 MB). Free, no account needed.	ไฟล์ดาวน์โหลดขนาดเล็ก (ไม่เกิน 200 MB) ฟรี ไม่ต้องใช้บัญชี
+A small file that lists what an app is called, what it needs and what it's allowed to do.	ไฟล์ขนาดเล็กที่ระบุชื่อแอป สิ่งที่แอปต้องใช้ และสิทธิ์ที่ได้รับอนุญาต
+A smart contract (EVM bytecode)	Smart Contract (EVM Bytecode)
+A way of writing bytes as two-character codes (00 to FF). The rawest view of a file.	การแสดงข้อมูลไบต์เป็นรหัสเลขฐานสิบหก 2 หลัก (00 ถึง FF) ซึ่งเป็นมุมมองข้อมูลดิบที่สุดของไฟล์ (Hex)
+A way to build desktop apps out of web pages. The app is basically a website with its own browser.	เฟรมเวิร์กสำหรับสร้างแอปเดสก์ท็อปด้วยเทคโนโลยีเว็บ โดยตัวแอปทำงานเสมือนเว็บไซต์ที่มีเบราว์เซอร์ในตัว
+A website	เว็บไซต์
+A website for my bakery	เว็บไซต์สำหรับร้านเบเกอรี่ของฉัน
+AI	AI
+AI cost	ค่าใช้จ่าย AI
+AI cost (estimate)	ค่าใช้จ่าย AI (ประมาณการ)
+AI cost (part estimate)	ค่าใช้จ่าย AI (ประมาณการบางส่วน)
+AI model file	ไฟล์โมเดล AI
+AI name	ชื่อ AI
+AI use this session	การใช้งาน AI ในเซสชันนี้
+API boundary	ขอบเขต API
+API key	API Key
+API key (stored in your system keychain)	API Key (จัดเก็บอย่างปลอดภัยใน Keychain ของระบบ)
+API key, if it needs one	API Key (หากจำเป็นต้องใช้)
+About 10 GB. Free for personal use with a Unity account.	ขนาดประมาณ 10 GB ฟรีสำหรับใช้งานส่วนตัวด้วยบัญชี Unity
+About 60 GB, an Epic Games account, and Visual Studio's C++ tools.	ขนาดประมาณ 60 GB ต้องใช้บัญชี Epic Games และชุดเครื่องมือ C++ ของ Visual Studio
+Add	เพิ่ม
+Add Visual Studio's C++ tools	เพิ่มเครื่องมือ C++ ของ Visual Studio
+Add a brain	เพิ่ม AI
+Add a fal.ai key	เพิ่มคีย์ fal.ai
+Add a folder…	เพิ่มโฟลเดอร์…
+Add a plugin	เพิ่มปลั๊กอิน
+Add an AI brain and I'll read this evidence for you, answer follow-up questions and point at the proof.	เพิ่ม AI เพื่อให้ช่วยอ่านหลักฐานนี้ ตอบคำถามเพิ่มเติม และชี้จุดที่เป็นข้อพิสูจน์ให้คุณ
+Add an AI by its address	เพิ่ม AI ด้วย URL / ที่อยู่เซิร์ฟเวอร์
+Add another	เพิ่มอีกรายการ
+Add it again, to choose another account's folder for it.	เพิ่มซ้ำอีกครั้งเพื่อเลือกโฟลเดอร์ของอีกบัญชีหนึ่ง
+Add more info. The builder reads it at its next step.	เพิ่มข้อมูลเพิ่มเติม Builder จะอ่านข้อความนี้ในขั้นตอนถัดไป
+Add pictures	เพิ่มรูปภาพ
+Add pictures of the original	เพิ่มรูปภาพของต้นฉบับ
+Add pictures of the original (optional: screenshots help it look right)	เพิ่มรูปภาพของต้นฉบับ (ไม่บังคับ: ภาพหน้าจอช่วยให้สร้างออกมาได้เหมือนจริงยิ่งขึ้น)
+Add to a running build	ส่งข้อความเพิ่มใน Build ที่กำลังทำงาน
+Added	เพิ่มแล้ว
+Added {n} picture(s). The builder uses them from your next change.	เพิ่มรูปภาพ {n} รูปแล้ว Builder จะนำไปใช้ตั้งแต่การแก้ไขครั้งถัดไป
+Address to file offset	แปลง Address เป็น File Offset
+Adds its decompiler to Deep mode. Craft Anything can download and set it up for you.	เพิ่ม Decompiler ของ Ghidra ให้กับ Deep mode โดย Craft Anything สามารถดาวน์โหลดและตั้งค่าให้คุณได้อัตโนมัติ
+Advanced	ขั้นสูง
+After installing one, look for it again.	หลังจากติดตั้งเสร็จแล้ว ให้กดค้นหาอีกครั้ง
+Agent	Agent
+Allow generated assets	อนุญาตให้สร้าง Asset ด้วย AI
+Allow once	อนุญาตครั้งนี้ครั้งเดียว
+Allowed for this project	อนุญาตสำหรับโปรเจกต์นี้แล้ว
+Allowed for this project.	อนุญาตสำหรับโปรเจกต์นี้แล้ว
+Allowed in	อนุญาตใน
+Allowed once	อนุญาตครั้งเดียวแล้ว
+Allowed once.	อนุญาตครั้งเดียวแล้ว
+Also list projects from	แสดงโปรเจกต์เพิ่มเติมจากโฟลเดอร์
+Always for this project	อนุญาตเสมอสำหรับโปรเจกต์นี้
+An Android app	แอป Android
+An Android app package: the file you install on a phone.	แพ็กเกจแอป Android (APK) คือไฟล์ที่ใช้ติดตั้งลงในโทรศัพท์
+An Apple settings file (plist)	ไฟล์ตั้งค่าของระบบ Apple (plist)
+An app	แอปพลิเคชัน
+An app or a file	แอปหรือไฟล์
+Analyse a JavaScript app	วิเคราะห์แอป JavaScript
+Analyse a page's JavaScript	วิเคราะห์ JavaScript ของหน้าเว็บ
+Android app code (DEX)	โค้ดแอป Android (DEX)
+Android app components	คอมโพเนนต์ของแอป Android
+Android app package	แพ็กเกจแอป Android
+Android apps	แอป Android
+Android class	คลาส Android
+Android method bytecode	Bytecode ของเมธอด Android
+Android resources	Resources ของแอป Android
+Annotate function	ใส่คำอธิบายฟังก์ชัน
+Another build is working, so this one waits its turn.	มีอีก Build กำลังทำงานอยู่ โปรเจกต์นี้จึงรอคิวถัดไป
+Answer a project's question	ตอบคำถามของโปรเจกต์
+Answer any of them in a message below.	พิมพ์ตอบคำถามข้อใดก็ได้ในช่องข้อความด้านล่าง
+Answered by {name}	ตอบโดย {name}
+Answers come from {brain}. To build, set up a coding agent in Settings → AI.	คำตอบมาจาก {brain} หากต้องการสร้างโปรเจกต์ กรุณาตั้งค่า Coding Agent ใน ตั้งค่า → AI
+App	แอป
+App details on device	รายละเอียดแอปบนอุปกรณ์
+Apple apps	แอประบบ Apple
+Apply model options	ใช้ตัวเลือกโมเดล
+Approve an agent action	อนุมัติการทำงานของ Agent
+Apps and games: keep refining until they look this alike to your pictures. Off, the likeness is only reported.	สำหรับแอปและเกม: ปรับปรุงซ้ำจนกว่าจะมีความคล้ายคลึงกับรูปภาพของคุณตามเกณฑ์นี้ หากปิดไว้จะรายงานเฉพาะค่าความคล้ายคลึง
+Architectures	สถาปัตยกรรม
+Archive	ไฟล์ Archive
+Archives	ไฟล์ Archive
+Ask a question	ถามคำถาม
+Ask about a build	ถามเกี่ยวกับการ Build
+Ask about the build	ถามเกี่ยวกับการ Build นี้
+Ask about the build, e.g. "where are the latest files?" Nothing changes and no build starts.	ถามเกี่ยวกับโปรเจกต์ เช่น "ไฟล์ล่าสุดอยู่ที่ไหน?" โดยจะไม่มีการแก้ไขไฟล์หรือเริ่ม Build ใหม่
+Ask about this game	ถามเกี่ยวกับเกมนี้
+Ask anything, e.g. "What does this program do?"	ถามอะไรก็ได้ เช่น "โปรแกรมนี้ทำหน้าที่อะไร?"
+Ask before running anything	ถามก่อนสั่งรันโค้ดหรือคำสั่งเสมอ
+Ask each time	ถามทุกครั้ง
+Ask first	ถามก่อนเสมอ
+Ask for a change	สั่งแก้ไขหรือปรับปรุงเพิ่มเติม
+Ask for a change, e.g. "bigger buttons" or "add a dark mode"	สั่งแก้ไข เช่น "ทำปุ่มให้ใหญ่ขึ้น" หรือ "เพิ่มโหมดมืด (Dark mode)"
+Ask for a change, e.g. "make it faster" or "add a high-score table"	สั่งแก้ไข เช่น "ทำให้เร็วขึ้น" หรือ "เพิ่มตารางคะแนนสูงสุด"
+Ask for a change, e.g. "make the header blue" or "add a contact form"	สั่งแก้ไข เช่น "เปลี่ยนแถบหัวเว็บเป็นสีน้ำเงิน" หรือ "เพิ่มฟอร์มติดต่อเรา"
+Ask in your own words. Every answer shows how sure we are, and the proof.	ถามด้วยภาษาของคุณเองได้เลย ทุกคำตอบจะระบุระดับความเชื่อมั่นพร้อมแสดงหลักฐานอ้างอิง
+Ask me	ถามฉัน
+Ask the agent about this	ถาม Agent เกี่ยวกับสิ่งนี้
+Ask the agent about this target. It cites evidence for every claim.	ถาม Agent เกี่ยวกับเป้าหมายนี้ โดย Agent จะอ้างอิงหลักฐาน (Evidence) ในทุกคำตอบ
+Ask the agent…	ถาม Agent…
+Ask the person	ถามผู้ใช้
+Ask: "How does the % key work?"	ลองถาม: "ปุ่ม % ทำงานอย่างไร?"
+Ask: "Is it safe to run?"	ลองถาม: "ไฟล์นี้รันได้อย่างปลอดภัยไหม?"
+Ask: "What does it send over the internet?"	ลองถาม: "โปรแกรมนี้ส่งข้อมูลอะไรออกสู่อินเทอร์เน็ตบ้าง?"
+Asking for its models…	กำลังดึงรายการโมเดล…
+Asset catalog	Asset Catalog
+At most this many rounds of fixes after the first build.	จำนวนรอบสูงสุดในการปรับปรุงแก้ไขหลังจากการ Build ครั้งแรก
+Attach pictures	แนบรูปภาพ
+Attach pictures (or drop or paste them here)	แนบรูปภาพ (หรือลากมาวาง / กดวางที่นี่)
+Auto mode	โหมดอัตโนมัติ
+Automatic	อัตโนมัติ
+Automatic ({name})	อัตโนมัติ ({name})
+Back	ย้อนกลับ
+Best guess	การคาดการณ์
+Best guess: a reasonable reading, but not proven.	การคาดการณ์: การตีความที่สมเหตุสมผลจากข้อมูลที่มี แต่ยังไม่ได้พิสูจน์ยืนยัน 100%
+Binary layout	โครงสร้างไบนารี
+Blocked	ถูกบล็อก
+Bookmark	บุ๊กมาร์ก
+Budget for a new project	งบประมาณต่อโปรเจกต์ใหม่
+Bug report	รายงานปัญหา
+Build	Build
+Build a rebuild ledger	สร้างตารางติดตามการสร้างใหม่
+Build a stand-in backend	สร้าง Backend จำลอง
+Build with	สร้างด้วย
+Build with this	สร้างด้วยสิ่งนี้
+Build with {name}	สร้างด้วย {name}
+Build with {name} instead	เปลี่ยนไปสร้างด้วย {name} แทน
+Build without it	สร้างโดยไม่ใช้สิ่งนี้
+Builder's questions:	คำถามจาก Builder:
+Building	กำลังสร้าง
+Building needs a coding agent such as Claude Code, or an AI with an API key.	การสร้างโปรเจกต์ต้องใช้ Coding Agent เช่น Claude Code หรือ AI ที่ตั้งค่า API Key แล้ว
+Builds	รายการ Build
+Builds and answers may use it again.	สามารถนำกลับมาใช้สร้างโปรเจกต์และตอบคำถามได้อีกครั้ง
+Builds at once	จำนวน Build พร้อมกันสูงสุด
+Builds keep going without stopping to ask you before an action. The builder still never deletes outside its project, changes system settings or publishes anything, and stays within each project's asset budget.	ดำเนินการสร้างต่อเนื่องโดยไม่หยุดถามก่อนทำแต่ละขั้นตอน ทั้งนี้ Builder จะไม่ลบไฟล์นอกโฟลเดอร์โปรเจกต์ ไม่แก้การตั้งค่าระบบ ไม่เผยแพร่ข้อมูลใดๆ และใช้งบสร้าง Asset ไม่เกินที่กำหนดไว้
+Builds use this one. Click to choose automatically again.	ใช้ตัวนี้ในการสร้างโปรเจกต์ คลิกเพื่อกลับไปเลือกแบบอัตโนมัติ
+Built by	สร้างโดย
+Built with	พัฒนาด้วย
+Built with {stack}, as you asked, so no game engine is needed.	สร้างด้วย {stack} ตามที่คุณระบุ จึงไม่จำเป็นต้องใช้ Game Engine
+Call graph	Call graph
+Call path	เส้นทางการเรียกฟังก์ชัน
+Call the build done	ทำเครื่องหมายว่าเสร็จสมบูรณ์
+Called done. A new message carries on from here.	ทำเครื่องหมายว่าเสร็จสมบูรณ์แล้ว หากส่งข้อความใหม่จะทำงานต่อจากจุดนี้
+Cancel	ยกเลิก
+Cancel: don't use this folder	ยกเลิก: ไม่ใช้โฟลเดอร์นี้
+Capture a website for rebuilding	เก็บข้อมูลเว็บไซต์เพื่อสร้างใหม่
+Capture inventories	รายการข้อมูลที่เก็บได้
+Capture menus, dialogs and tabs	เก็บภาพเมนู กล่องโต้ตอบ และแท็บต่างๆ
+Change	เปลี่ยน
+Change a setting	เปลี่ยนการตั้งค่า
+Change an AI's model	เปลี่ยนโมเดลของ AI
+Change how hard an AI thinks	เปลี่ยนระดับความละเอียดในการคิดของ AI
+Change it	เปลี่ยน
+Change…	เปลี่ยน…
+Check	ตรวจสอบ
+Check .NET native calls	ตรวจสอบการเรียก Native โค้ดของ .NET
+Check a rebuild claim	ตรวจสอบรายการในโปรเจกต์ที่สร้างใหม่
+Check a scripted web session	ตรวจสอบเซสชันเว็บแบบสคริปต์
+Check an answer	ตรวจสอบคำตอบ
+Check decompiled C#	ตรวจสอบโค้ด C# ที่ Decompile แล้ว
+Check my build	ตรวจสอบ Build ของฉัน
+Check the JEB connection	ตรวจสอบการเชื่อมต่อ JEB
+Check the asset keys	ตรวจสอบคีย์สำหรับสร้าง Asset
+Check the setup	ตรวจสอบการตั้งค่าระบบ
+Check {n}	รอบตรวจสอบที่ {n}
+Check {n}: about {s}% like the original	รอบตรวจสอบที่ {n}: คล้ายคลึงต้นฉบับประมาณ {s}%
+Checked against Godot's official checksums before it's used.	ตรวจสอบความถูกต้องด้วย Checksum ทางการของ Godot ก่อนใช้งานเสมอ
+Checking	กำลังตรวจสอบ
+Choose a file	เลือกไฟล์
+Choose a folder…	เลือกโฟลเดอร์…
+Choose a function, string or section to see it here.	เลือก Function, String หรือ Section ทางซ้ายเพื่อดูรายละเอียดที่นี่
+Choose an AI's job	กำหนดหน้าที่ของ AI
+Choose the folder Ghidra is installed in.	เลือกโฟลเดอร์ที่ติดตั้ง Ghidra ไว้
+Choose what the builder's questions get	เลือกว่าจะจัดการกับคำถามจาก Builder อย่างไร
+Choose what to recreate, say what you want, then press Start.	เลือกสิ่งที่ต้องการสร้างใหม่ พิมพ์สิ่งที่ต้องการ แล้วกด เริ่มต้น
+Choose…	เลือก…
+Classes	Classes
+Claude Code folder (CLAUDE_CONFIG_DIR)	โฟลเดอร์ของ Claude Code (CLAUDE_CONFIG_DIR)
+Clean room	Clean room
+Clean room / Deep	Clean room / Deep
+Clean room never reads the original's code, files or page source. Deep mode reads them with every tool Craft Anything has.	โหมด Clean room จะไม่อ่านโค้ด ไฟล์ภายใน หรือ Source ของหน้าเว็บต้นฉบับเลย ส่วน Deep mode จะใช้เครื่องมือทั้งหมดของ Craft Anything เพื่ออ่านข้อมูลเชิงลึก
+Clean room never reads the original's code, files or page source: it works from what you can see. Deep reads them with every tool, and with Ghidra when it's installed. Every finding records which was used.	Clean room จะไม่อ่านโค้ด ไฟล์ หรือ Source ของต้นฉบับ แต่ทำงานจากสิ่งที่มองเห็นจากภายนอกเท่านั้น ส่วน Deep จะอ่านข้อมูลด้วยทุกเครื่องมือที่มีรวมถึง Ghidra (หากติดตั้งไว้) โดยทุกหลักฐานจะบันทึกไว้ว่าใช้โหมดใด
+Clean room on	เปิดโหมด Clean room อยู่
+Clean room or Deep	Clean room หรือ Deep
+Clean room: nothing inside the original is read. We work from what you can see: pictures, the page as a visitor sees it, and watching it run.	Clean room: ไม่มีการอ่านโค้ดหรือไฟล์ภายในต้นฉบับ เราทำงานจากสิ่งที่เห็นภายนอก เช่น ภาพหน้าจอ หน้าเว็บที่ผู้เข้าชมเห็น และการสังเกตขณะโปรแกรมทำงาน
+Clear finished	ล้างรายการที่เสร็จแล้ว
+Close	ปิด
+Close a Frida session	ปิดเซสชัน Frida
+Close a GDB session	ปิดเซสชัน GDB
+Close a Rizin debug session	ปิดเซสชันดีบัก Rizin
+Close a pinned build	ปิด Build ที่ปักหมุดไว้
+Close it	ปิด
+Close it first.	กรุณาปิดโปรแกรมนั้นก่อน
+Close the website	ปิดเว็บไซต์
+Code reconstructed from a program that looks like the C language. Close to what the program does, but not its original source.	โค้ดที่จำลองขึ้นใหม่จากไฟล์โปรแกรมให้อ่านง่ายคล้ายภาษา C (Pseudo-C) ซึ่งใกล้เคียงกับการทำงานจริงแต่ไม่ใช่ Source Code ต้นฉบับ
+Code signature	ลายเซ็นดิจิทัลของโค้ด
+Coding agent app	แอป Coding Agent
+Command palette (Ctrl/⌘ K)	หน้าต่างคำสั่งด่วน Command Palette (Ctrl/⌘ K)
+Commands:	คำสั่ง:
+Compare WebAssembly interfaces	เปรียบเทียบอินเทอร์เฟซ WebAssembly
+Compare module exports	เปรียบเทียบ Exports ของโมดูล
+Compare two .NET builds	เปรียบเทียบสอง .NET Builds
+Compare two app versions	เปรียบเทียบแอปสองเวอร์ชัน
+Compare two artifacts	เปรียบเทียบสอง Artifacts
+Compare two evidence bundles	เปรียบเทียบชุดหลักฐานสองชุด
+Compare two functions	เปรียบเทียบสองฟังก์ชัน
+Compare two page captures	เปรียบเทียบข้อมูลหน้าเว็บสองชุด
+Compare two runs	เปรียบเทียบผลการรันสองครั้ง
+Compare two screenshots	เปรียบเทียบภาพหน้าจอสองภาพ
+Comparing and rebuilding	การเปรียบเทียบและการสร้างใหม่
+Compiled Python file	ไฟล์ Python ที่คอมไพล์แล้ว (.pyc)
+Connect	เชื่อมต่อ
+Connect agent apps	เชื่อมต่อแอป Agent
+Connect to a browser	เชื่อมต่อกับเบราว์เซอร์
+Connect {name}	เชื่อมต่อ {name}
+Connected devices	อุปกรณ์ที่เชื่อมต่ออยู่
+Connected phone	โทรศัพท์ที่เชื่อมต่ออยู่
+Context window	ขนาด Context Window
+Continue	ทำต่อ
+Contradicted	ขัดแย้งกับหลักฐาน
+Control-flow graph: a map of every path a function can take, like a flowchart.	Control-flow graph (CFG): แผนผังแสดงเส้นทางการทำงานทุกแยกที่เป็นไปได้ภายในฟังก์ชัน คล้ายกับ Flowchart
+Copies share the files it saves beside itself.	สำเนาจะใช้ไฟล์ที่บันทึกไว้ข้างเคียงร่วมกัน
+Copy a file off the phone	คัดลอกไฟล์ออกจากโทรศัพท์
+Copy a file to the phone	คัดลอกไฟล์ไปยังโทรศัพท์
+Copy an app off the phone	คัดลอกแอปออกจากโทรศัพท์
+Copy the command	คัดลอกคำสั่ง
+Copy the evidence id	คัดลอกรหัสหลักฐาน
+Couldn't add the pictures:	ไม่สามารถเพิ่มรูปภาพได้:
+Couldn't answer:	ไม่สามารถตอบคำถามได้:
+Couldn't attach the pictures:	ไม่สามารถแนบรูปภาพได้:
+Couldn't look through that folder.	ไม่สามารถอ่านข้อมูลในโฟลเดอร์นั้นได้
+Couldn't open it.	ไม่สามารถเปิดได้
+Couldn't open the folder.	ไม่สามารถเปิดโฟลเดอร์ได้
+Couldn't open {}: {}	ไม่สามารถเปิด {}: {}
+Couldn't save your settings.	บันทึกการตั้งค่าไม่ได้
+Couldn't start a worker thread: {e}	ไม่สามารถเริ่มเธรดทำงานเบื้องหลังได้: {e}
+Couldn't start it.	ไม่สามารถเริ่มทำงานได้
+Coverage unknown	ไม่ทราบขอบเขตการตรวจสอบ
+Craft Anything	Craft Anything
+Craft Anything can't build with {engine}, so Unity is the closest match.	Craft Anything ยังไม่รองรับการสร้างด้วย {engine} จึงเลือกใช้ Unity ซึ่งใกล้เคียงที่สุดแทน
+Craft Anything or the computer closed while it was working. Everything so far is kept; Continue picks up where it stopped.	Craft Anything หรือคอมพิวเตอร์ถูกปิดไประหว่างกำลังทำงาน ข้อมูลทั้งหมดจนถึงจุดล่าสุดถูกเก็บรักษาไว้ กด "ทำต่อ" เพื่อเริ่มต่อจากจุดเดิมได้เลย
+Craft Anything reads its code and files with every tool it has. For your private use.	Craft Anything จะอ่านโค้ดและไฟล์ภายในด้วยเครื่องมือทั้งหมดที่มี เหมาะสำหรับการใช้งานส่วนตัวของคุณ
+Craft Anything reads the original's code, files and page source with every tool it has, and with Ghidra when it's installed.	Craft Anything จะอ่านโค้ด ไฟล์ และ Source ของหน้าเว็บต้นฉบับด้วยเครื่องมือทั้งหมดที่มี รวมถึงใช้ Ghidra เมื่อติดตั้งไว้
+Craft Anything report.md	รายงาน Craft Anything.md
+Craft Anything's records, checks and anything it built in app/ are deleted. Your own files in the folder stay as they are.	บันทึก ผลการตรวจสอบ และสิ่งที่ Craft Anything สร้างไว้ในโฟลเดอร์ app/ จะถูกลบ ส่วนไฟล์ของคุณเองในโฟลเดอร์จะยังคงอยู่ตามเดิม
+Crash dump	ไฟล์ข้อมูลการแครช
+Create the project	สร้างโปรเจกต์
+Critical	สำคัญมาก
+Cross-reference: a place in the program that uses or calls the thing you're looking at.	Cross-reference (Xref): ตำแหน่งอื่นในโปรแกรมที่มีการอ้างอิงหรือเรียกใช้สิ่งที่คุณกำลังดูอยู่
+Cross-references	รายการอ้างอิง
+Cross-references: the places in the program that use or call the thing you're looking at.	Cross-references (Xrefs): ตำแหน่งทั้งหมดในโปรแกรมที่มีการอ้างอิงหรือเรียกใช้สิ่งที่คุณกำลังดูอยู่
+Current document	เอกสารปัจจุบัน
+Cursor address	Address ณ ตำแหน่งเคอร์เซอร์
+Cursor function	ฟังก์ชัน ณ ตำแหน่งเคอร์เซอร์
+Custom	กำหนดเอง
+Cutter command	คำสั่ง Cutter
+DOS load image	อิมเมจโปรแกรม DOS
+Databases	ฐานข้อมูล
+Decide yourself	ให้ตัดสินใจเองได้เลย
+Decode a radio recording	ถอดรหัสไฟล์บันทึกสัญญาณวิทยุ
+Decompile	Decompile
+Decompile Java with Vineflower	Decompile โค้ด Java ด้วย Vineflower
+Decompile many	Decompile หลายฟังก์ชันพร้อมกัน
+Decompile with JEB	Decompile ด้วย JEB
+Deep	Deep
+Deep mode now decompiles with Ghidra. The first look at a large program can take several minutes.	โหมด Deep จะใช้ Ghidra ช่วยในการ Decompile แล้ว การวิเคราะห์โปรแกรมขนาดใหญ่ครั้งแรกอาจใช้เวลาหลายนาที
+Deep mode on	เปิดโหมด Deep อยู่
+Deep: we read its code, files and page source with every tool we have, and with Ghidra when it's installed. Click to switch.	Deep: อ่านโค้ด ไฟล์ภายใน และ Source ของหน้าเว็บด้วยทุกเครื่องมือที่มี รวมถึง Ghidra (เมื่อติดตั้งไว้) คลิกเพื่อสลับโหมด
+Default	ค่าเริ่มต้น
+Delete a project	ลบโปรเจกต์
+Delete it	ลบเลย
+Delete the project	ลบโปรเจกต์นี้
+Delete {name}?	ต้องการลบ {name} หรือไม่?
+Deleted.	ลบเรียบร้อยแล้ว
+Deleted. Your own files are still in the folder.	ลบเรียบร้อยแล้ว ไฟล์ของคุณเองยังคงอยู่ในโฟลเดอร์ตามเดิม
+Delete…	ลบ…
+Deliberately scrambled to make it hard to read, without changing what it does.	ถูกทำให้ซับซ้อนหรืออ่านยากโดยเจตนา (Obfuscated) โดยที่การทำงานของโปรแกรมยังเหมือนเดิม
+Demangle Swift symbols	แปลงชื่อ Symbol ของ Swift ให้อ่านง่าย
+Details	รายละเอียด
+Details about the selected item appear here.	รายละเอียดของรายการที่เลือกจะแสดงที่นี่
+Detect	ตรวจหาอัตโนมัติ
+Device details	รายละเอียดอุปกรณ์
+Device features	ฟีเจอร์ของอุปกรณ์
+Device folder	โฟลเดอร์ในอุปกรณ์
+Device log	ล็อกของอุปกรณ์
+Disassemble sBPF code	Disassemble โค้ด sBPF
+Disassembly	Disassembly
+Disconnect agent apps	ยกเลิกการเชื่อมต่อแอป Agent
+Dismiss	ปิดข้อความ
+Dispatch metadata	ข้อมูลเมตาดาต้าการเรียกฟังก์ชัน
+Display info	ข้อมูลหน้าจอแสดงผล
+Do you have permission?	คุณมีสิทธิ์ในการตรวจสอบไฟล์นี้หรือไม่?
+Does it talk to the internet?	โปรแกรมนี้เชื่อมต่ออินเทอร์เน็ตหรือไม่?
+Does it track me?	แอปนี้มีการติดตามตัวฉันหรือไม่?
+Don't allow	ไม่อนุญาต
+Don't ask again (you can change this in Settings)	ไม่ต้องถามอีก (เปลี่ยนได้ภายหลังในหน้าตั้งค่า)
+Done	เสร็จสิ้น
+Download	ดาวน์โหลด
+Download Godot {v}	ดาวน์โหลด Godot {v}
+Download Unity Hub	ดาวน์โหลด Unity Hub
+Download and use Ghidra	ดาวน์โหลดและใช้งาน Ghidra
+Download it from unity.com and install it.	ดาวน์โหลดจาก unity.com แล้วติดตั้งลงในเครื่อง
+Download it from unrealengine.com and install it.	ดาวน์โหลดจาก unrealengine.com แล้วติดตั้งลงในเครื่อง
+Download the Epic Games Launcher	ดาวน์โหลด Epic Games Launcher
+Downloads keep going in the background.	การดาวน์โหลดจะทำงานต่อในพื้นหลัง
+Drive an app's screen	ควบคุมหน้าจอของแอป
+Drop a calculator app (or any small program) on the window.	ลองลากแอปเครื่องคิดเลข (หรือโปรแกรมขนาดเล็กใดก็ได้) มาวางในหน้าต่างนี้
+Drop a file or app anywhere in this window.	ลากไฟล์หรือแอปมาวางตรงไหนก็ได้ในหน้าต่างนี้
+Drop the file on the window. We only read it; nothing runs.	ลากไฟล์มาวางในหน้าต่างได้เลย ระบบจะแค่อ่านข้อมูลโดยไม่สั่งรันโปรแกรม
+Drop to attach	ปล่อยเมาส์เพื่อแนบไฟล์
+Drop to open it	ปล่อยเมาส์เพื่อเปิดไฟล์
+Duplicate	ทำสำเนา
+Duplicate a project	ทำสำเนาโปรเจกต์
+Duplicate the project	ทำสำเนาโปรเจกต์นี้
+Each answer says how sure we are: Seen it, Worked it out or Best guess.	ทุกคำตอบจะบอกระดับความเชื่อมั่นอย่างชัดเจน: พบโดยตรง, คำนวณสรุปได้ หรือ การคาดการณ์
+Edit a project file	แก้ไขไฟล์ในโปรเจกต์
+Edit them in place	แก้ไขไฟล์เหล่านั้นโดยตรง
+Effort:	ระดับการคิด (Effort):
+Electron and JavaScript	Electron และ JavaScript
+Electron fuses	การตั้งค่า Electron Fuses
+Engines	เอนจินและเครื่องมือ
+Engines and settings	เอนจินและการตั้งค่า
+Enter a full web address, like example.com or https://example.com/page.	กรอก URL ของเว็บไซต์ เช่น example.com หรือ https://example.com/page
+Enter to send · Shift+Enter for a new line	กด Enter เพื่อส่ง · กด Shift+Enter เพื่อขึ้นบรรทัดใหม่
+Epic's own installer. It only opens if Epic's signature checks out.	ตัวติดตั้งทางการของ Epic โดยระบบจะเปิดรันเฉพาะเมื่อตรวจผ่านลายเซ็นดิจิทัลของ Epic เท่านั้น
+Essentials	ข้อมูลสำคัญ
+Every build of this project.	รายการ Build ทั้งหมดของโปรเจกต์นี้
+Every finding is saved here with how sure we are.	ทุกข้อค้นพบจะถูกบันทึกไว้ที่นี่พร้อมระดับความเชื่อมั่น
+Every tool as well: a workbench with functions, bytes, references and evidence.	มาพร้อมเครื่องมือครบชุด: หน้า Workbench สำหรับดู Functions, Bytes, Xrefs และหลักฐานทั้งหมด
+Everything found so far, as a Markdown file.	ส่งออกข้อมูลทั้งหมดที่พบจนถึงตอนนี้เป็นไฟล์ Markdown
+Everything so far is kept. Continue picks up where it stopped.	ข้อมูลทั้งหมดจนถึงตอนนี้ถูกบันทึกไว้แล้ว กด "ทำต่อ" เพื่อเริ่มจากจุดที่ค้างไว้ได้เลย
+Evidence	หลักฐาน
+Evidence ledger	รายการหลักฐาน
+Evidence so far	หลักฐานที่พบจนถึงตอนนี้
+Explain a function	อธิบายการทำงานของฟังก์ชัน
+Explain like I'm new	อธิบายแบบเข้าใจง่ายสำหรับมือใหม่
+Export a report	ส่งออกรายงาน
+Export a report (Markdown)	ส่งออกรายงาน (Markdown)
+Export captured scripts	ส่งออกสคริปต์ที่เก็บได้
+Export evidence	ส่งออกข้อมูลหลักฐาน
+Export report	ส่งออกรายงาน
+Export the observed API as OpenAPI	ส่งออก API ที่สังเกตพบเป็น OpenAPI
+Extended	ขยายเพิ่มเติม
+Extract an archive	แตกไฟล์ Archive
+Extract firmware	แยกไฟล์จาก Firmware
+Extract with this	ดึงไฟล์ด้วยเครื่องมือนี้
+Extracts	การดึงไฟล์ข้อมูล
+File formats	รูปแบบไฟล์
+Files packed inside a file	ไฟล์ย่อยที่บรรจุอยู่ภายในไฟล์นี้
+Filter	ตัวกรอง
+Filter by name	กรองตามชื่อ
+Filter the files	กรองรายการไฟล์
+Filter…	กรองข้อมูล…
+Find Android classes	ค้นหาคลาส Android
+Find Java classes	ค้นหาคลาส Java
+Find a call path	ค้นหาเส้นทางการเรียกฟังก์ชัน
+Find a game's files	ค้นหาไฟล์ของเกม
+Find an app	ค้นหาแอป
+Find in-page MCP tools	ค้นหาเครื่องมือ MCP บนหน้าเว็บ
+Find it automatically	ค้นหาอัตโนมัติ
+Find out how any software works, then craft your own.	ทำความเข้าใจว่าซอฟต์แวร์ทำงานอย่างไร แล้วสร้างขึ้นใหม่ในแบบของคุณเอง
+Find the original source line	ค้นหาบรรทัด Source Code ต้นฉบับ
+Firmware regions	ส่วนย่อยของ Firmware
+Fold the sidebar	พับเก็บแถบด้านข้าง
+Folders of projects, and projects started in a folder you picked. Removing one only takes it off the list.	โฟลเดอร์รวมโปรเจกต์ และโปรเจกต์ที่เริ่มในโฟลเดอร์ที่คุณเลือกเอง การนำออกจะลบเฉพาะออกจากรายการแสดงผลเท่านั้น
+Follow the installer that opened. Come back here when it's done.	ทำตามขั้นตอนในหน้าต่างติดตั้งที่เปิดขึ้นมา เมื่อเสร็จแล้วให้กลับมาที่หน้านี้
+Follow the steps on rustup.rs, then come back here.	ทำตามขั้นตอนการติดตั้งบนเว็บ rustup.rs เมื่อเสร็จแล้วให้กลับมาที่หน้านี้
+For everything you make, like the switch in the title bar.	ใช้กับทุกโปรเจกต์ที่คุณสร้าง เหมือนกับปุ่มสลับบนแถบด้านบน
+For example: a website for my bakery	ตัวอย่างเช่น: เว็บไซต์สำหรับร้านเบเกอรี่ของฉัน
+For example: recreate this website	ตัวอย่างเช่น: สร้างเว็บไซต์นี้ขึ้นใหม่
+For example: the same app, but simpler	ตัวอย่างเช่น: แอปแบบเดียวกันแต่ใช้งานง่ายขึ้น
+For example: the same game, with a high-score table	ตัวอย่างเช่น: เกมแบบเดียวกันแต่เพิ่มตารางคะแนนสูงสุด
+Force-stop an app	บังคับหยุดการทำงานของแอป
+Forget the key	ลบคีย์ที่บันทึกไว้
+Found on this computer	ตรวจพบในเครื่องนี้
+Found {} AI option(s) on this computer	ตรวจพบตัวเลือก AI {} รายการในเครื่องนี้
+Frida devices	อุปกรณ์ Frida
+Frida instrumentation	การทำ Instrumentation ด้วย Frida
+Frida processes	โปรเซส Frida
+Frida session status	สถานะเซสชัน Frida
+From	จาก
+Frozen copy	สำเนาแบบคงสภาพ
+Function address	Address ของฟังก์ชัน
+Function assembly	โค้ด Assembly ของฟังก์ชัน
+Function dossier	ข้อมูลสรุปเชิงลึกของฟังก์ชัน
+Function info	ข้อมูลฟังก์ชัน
+Function instructions	ชุดคำสั่งภายในฟังก์ชัน
+Function references	การอ้างอิงของฟังก์ชัน
+Functions	ฟังก์ชัน
+GDB command	คำสั่ง GDB
+GDB session status	สถานะเซสชัน GDB
+Game assets	ไฟล์ Asset ของเกม
+Game engines	Game Engines
+Game files	ไฟล์เกม
+General	ทั่วไป
+Generate a 3D model	สร้างโมเดล 3D
+Generate a picture	สร้างรูปภาพ
+Generate custom pictures and models	สร้างรูปภาพและโมเดล 3D ด้วย AI
+Generated art (games)	กราฟิกที่สร้างด้วย AI (สำหรับเกม)
+Generated assets	Asset ที่สร้างด้วย AI
+Generated pictures and 3D models are made with fal.ai.	รูปภาพและโมเดล 3D สร้างขึ้นผ่านบริการของ fal.ai
+Get Ghidra	ติดตั้ง Ghidra
+Get Ghidra for Deep mode	ติดตั้ง Ghidra สำหรับโหมด Deep
+Get Unity Hub	ติดตั้ง Unity Hub
+Get a key at {name}	รับ API Key ได้ที่ {name}
+Get the Epic Games Launcher	ติดตั้ง Epic Games Launcher
+Get {name}	ติดตั้ง {name}
+Getting Ghidra	กำลังดาวน์โหลดและติดตั้ง Ghidra
+Getting Godot	กำลังดาวน์โหลดและติดตั้ง Godot
+Getting Unity Hub	กำลังดาวน์โหลด Unity Hub
+Getting the Epic Games Launcher	กำลังดาวน์โหลด Epic Games Launcher
+Ghidra	Ghidra
+Ghidra folder	โฟลเดอร์ Ghidra
+Ghidra is ready	Ghidra พร้อมใช้งานแล้ว
+Ghidra is ready. Deep mode uses it from now on.	Ghidra พร้อมใช้งานแล้ว โหมด Deep จะใช้ Ghidra วิเคราะห์ตั้งแต่ตอนนี้เป็นต้นไป
+Ghidra isn't installed, so the built-in decompiler stands in. Get it in Settings → Engines.	ยังไม่ได้ติดตั้ง Ghidra ระบบจึงใช้ Decompiler ในตัวแทน คุณสามารถติดตั้งเพิ่มได้ใน ตั้งค่า → เอนจินและเครื่องมือ
+Ghidra isn't on this computer yet, so the built-in decompiler stands in.	ยังไม่มี Ghidra ในเครื่องนี้ ระบบจึงใช้ Decompiler ในตัวแทน
+Ghidra will use half of this computer's memory (up to {gb} GB).	Ghidra จะใช้หน่วยความจำครึ่งหนึ่งของคอมพิวเตอร์เครื่องนี้ (สูงสุด {gb} GB)
+Ghidra will use up to {gb} GB of memory.	Ghidra จะใช้หน่วยความจำสูงสุด {gb} GB
+Ghidra, a free reverse-engineering tool from the NSA, gives Deep mode richer decompiled code and types.	Ghidra คือเครื่องมือ Reverse Engineering ฟรีจาก NSA ที่ช่วยให้โหมด Deep ได้โค้ด Decompile และข้อมูลชนิดตัวแปรที่ละเอียดสมบูรณ์ยิ่งขึ้น
+Go home	กลับหน้าแรก
+Go program details	รายละเอียดโปรแกรมภาษา Go
+Go to address	ไปยัง Address
+Go to offset (0x…)	ไปยัง Offset (0x…)
+Go to the project	ไปยังโปรเจกต์
+Good enough	ดีพอแล้ว
+Got it	เข้าใจแล้ว
+Graph	กราฟ
+Half of this computer's memory, up to {gb} GB.	ครึ่งหนึ่งของหน่วยความจำเครื่องนี้ (สูงสุด {gb} GB)
+Here's a first look:	นี่คือผลการตรวจสอบเบื้องต้น:
+Here's what I found on that page:	นี่คือสิ่งที่พบในหน้าเว็บนั้น:
+Hex	Hex
+Hide pinned builds	ซ่อน Build ที่ปักหมุดไว้
+Hide the answer	ซ่อนคำตอบ
+Hide the console	ซ่อนหน้าต่าง Console
+High	สูง
+Home	หน้าแรก
+How alike a rebuild must look to the original before refining stops.	ระดับความคล้ายคลึงกับต้นฉบับที่ต้องการก่อนที่ระบบจะหยุดปรับปรุงอัตโนมัติ
+How closely may Craft Anything look at it?	ให้ Craft Anything ตรวจสอบในระดับใด?
+How complete is the rebuild	ความสมบูรณ์ของโปรเจกต์ที่สร้างใหม่
+How do I open an app?	ฉันจะเปิดตรวจสอบแอปได้อย่างไร?
+How do the window and the page talk to each other?	หน้าต่างโปรแกรมกับหน้าเว็บสื่อสารกันอย่างไร?
+How does the % key work?	ปุ่ม % ทำงานอย่างไร?
+How is this app built?	แอปนี้สร้างขึ้นด้วยเทคโนโลยีอะไร?
+How is this app put together?	โครงสร้างของแอปนี้ประกอบกันอย่างไร?
+How many projects may build at the same time. More wait their turn.	จำนวนโปรเจกต์ที่อนุญาตให้ Build พร้อมกัน ส่วนที่เกินจะรอคิวอัตโนมัติ
+How should the builder use them?	ต้องการให้ Builder ใช้ไฟล์เหล่านี้อย่างไร?
+I have Ghidra	ฉันมี Ghidra ในเครื่องแล้ว
+I have permission	ฉันมีสิทธิ์ในการตรวจสอบ
+I want to make things work together	ฉันต้องการเชื่อมต่อระบบหรือให้โปรแกรมทำงานร่วมกัน
+I'm checking whether it's safe	ฉันต้องการตรวจสอบความปลอดภัยของไฟล์
+I'm keeping old software alive	ฉันต้องการอนุรักษ์หรือปรับปรุงซอฟต์แวร์เก่าให้ใช้งานต่อได้
+I'm learning how things work	ฉันกำลังเรียนรู้ว่าซอฟต์แวร์ทำงานอย่างไร
+I'm new to this	ฉันเป็นมือใหม่
+ILSpy decompile	Decompile ด้วย ILSpy
+Ideas:	ไอเดียตัวอย่าง:
+Identify a Flutter build	ตรวจสอบโครงสร้างแอป Flutter
+Import a source folder	นำเข้าโฟลเดอร์ Source Code
+Import evidence	นำเข้าข้อมูลหลักฐาน
+Imports / Exports	Imports / Exports
+In Deep mode this one takes a game's own files out after the study. Click to stop.	ในโหมด Deep ตัวนี้จะทำหน้าที่ดึงไฟล์ Asset ของเกมออกมาหลังจากศึกษาโครงสร้างเสร็จ คลิกเพื่อยกเลิก
+In Unity Hub: sign in (or make a free account) and accept the free Personal licence. Then open Installs, press Install Editor and choose the recommended version. About 10 GB.	ใน Unity Hub: ลงชื่อเข้าใช้ (หรือสมัครบัญชีฟรี) และกดรับสิทธิ์ใช้งานแบบ Personal ฟรี จากนั้นไปที่เมนู Installs กด Install Editor แล้วเลือกเวอร์ชันที่แนะนำ (ขนาดประมาณ 10 GB)
+In the launcher: sign in, open Unreal Engine, then Library, and press + next to Engine Versions to install one. About 60 GB.	ใน Launcher: ลงชื่อเข้าใช้ เปิดเมนู Unreal Engine ไปที่แท็บ Library แล้วกดปุ่ม + ข้างหัวข้อ Engine Versions เพื่อติดตั้ง (ขนาดประมาณ 60 GB)
+In use	กำลังใช้งาน
+Inside	ภายในไฟล์
+Inspect a Dart AOT snapshot	ตรวจสอบ Dart AOT Snapshot
+Inspect a network recording	ตรวจสอบไฟล์บันทึกทราฟฟิกเครือข่าย
+Inspect a web page	ตรวจสอบหน้าเว็บเพจ
+Inspect an Electron page	ตรวจสอบหน้าแอป Electron
+Inspect data	ตรวจสอบข้อมูล
+Inspect instruction	ตรวจสอบคำสั่ง
+Inspector	ตัวตรวจสอบ
+Install Rust	ติดตั้ง Rust
+Install Unity Hub	ติดตั้ง Unity Hub
+Install Visual Studio Community (free) and tick "Game development with C++".	ติดตั้ง Visual Studio Community (ฟรี) และติ๊กเลือกหัวข้อ "Game development with C++"
+Install Xcode	ติดตั้ง Xcode
+Install an app	ติดตั้งแอปลงอุปกรณ์
+Install an engine	ติดตั้งเอนจินเสริม
+Install the launcher	ติดตั้ง Launcher
+Installed	ติดตั้งแล้ว
+Installed apps	แอปที่ติดตั้งในอุปกรณ์
+Inter-process communication: how two parts of an app (or two apps) send messages to each other.	Inter-process communication (IPC): กลไกที่สองส่วนของแอป (หรือระหว่างสองโปรแกรม) ใช้ส่งข้อความสื่อสารกัน
+Interface Builder documents	เอกสารหน้าจอ Interface Builder
+Interrupted	ถูกขัดจังหวะ
+Inventory an archive or app bundle	สำรวจรายการไฟล์ใน Archive หรือ App Bundle
+Investigating	กำลังวิเคราะห์
+Investigation so far	ผลการวิเคราะห์จนถึงตอนนี้
+Is Apktool available?	มี Apktool พร้อมใช้งานหรือไม่?
+Is adb available?	มี adb พร้อมใช้งานหรือไม่?
+Is an asset key set up?	ตั้งค่าคีย์สำหรับสร้าง Asset แล้วหรือยัง?
+Is anything in here a program?	ในไฟล์นี้มีโปรแกรมบรรจุอยู่หรือไม่?
+Is anything sensitive saved in plain text?	มีข้อมูลสำคัญถูกบันทึกไว้เป็นข้อความธรรมดา หรือไม่?
+Is it safe to look inside programs?	การเปิดดูภายในโปรแกรมปลอดภัยหรือไม่?
+Is it safe to run?	โปรแกรมนี้รันได้อย่างปลอดภัยไหม?
+Is there any readable text inside?	ภายในไฟล์มีข้อความที่อ่านออกได้บ้างไหม?
+Is this file safe to open?	ไฟล์นี้เปิดได้อย่างปลอดภัยไหม?
+It closed straight away.	โปรแกรมปิดตัวเองลงทันทีที่เปิด
+It closed straight away. It said:	โปรแกรมปิดตัวเองลงทันทีพร้อมข้อความ:
+It isn't on this computer yet. Craft Anything can download Ghidra {version} and the Java runtime it needs (about {mb} MB), check both against their publishers' checksums, and set them up in its own folder. Nothing else on your computer changes.	ยังไม่มี Ghidra ในเครื่องนี้ Craft Anything สามารถดาวน์โหลด Ghidra {version} พร้อม Java Runtime ที่ต้องใช้ (ประมาณ {mb} MB) ตรวจสอบ Checksum ของผู้พัฒนา และตั้งค่าไว้ในโฟลเดอร์เฉพาะให้โดยไม่กระทบส่วนอื่นของเครื่องคุณ
+It isn't on this computer yet. Install Ghidra {version} from its release page, then choose its folder.	ยังไม่มี Ghidra ในเครื่องนี้ กรุณาติดตั้ง Ghidra {version} จากหน้าดาวน์โหลดทางการ แล้วเลือกโฟลเดอร์ที่ติดตั้งไว้
+It's already open.	เปิดทำงานอยู่แล้ว
+It's already open. Right-click it to open another copy.	เปิดทำงานอยู่แล้ว คลิกขวาหากต้องการเปิดอีกหน้าต่างหนึ่ง
+It's done	เสร็จเรียบร้อยแล้ว
+It's mine, or I'm allowed to look	เป็นไฟล์ของฉันเอง หรือฉันได้รับอนุญาตให้ตรวจสอบ
+Its copy is deleted, with anything it saved there. The project itself stays as it is.	สำเนานี้รวมถึงข้อมูลที่บันทึกไว้ข้างเคียงจะถูกลบ ส่วนตัวโปรเจกต์หลักจะยังคงอยู่ตามเดิม
+Its folder is deleted with everything in it: what was built, the checks and the conversation.	โฟลเดอร์ของโปรเจกต์และข้อมูลทั้งหมดภายใน (โค้ดที่สร้าง ผลการตรวจสอบ และประวัติการสนทนา) จะถูกลบทั้งหมด
+Its own code	โค้ดของตัวโปรแกรมเอง
+Its own sign-in, settings and conversations: another folder is another account. Empty: its usual folder.	แยกการลงชื่อเข้าใช้ การตั้งค่า และประวัติการสนทนาเป็นอิสระ (การระบุโฟลเดอร์ใหม่คือการใช้อีกบัญชีหนึ่ง) หากเว้นว่างจะใช้โฟลเดอร์ปกติ
+Java archive overview	ภาพรวมไฟล์ Java Archive
+Java class	คลาส Java
+Java method bytecode and pseudo-Java	Bytecode และโค้ด Pseudo-Java ของเมธอด
+Java program code (one class)	โค้ดโปรแกรม Java (หนึ่งคลาส)
+Java programs	โปรแกรม Java
+Java runtime	Java Runtime
+Jobs	งานที่กำลังทำ
+Jobs ({n_jobs})	งานที่กำลังทำ ({n_jobs})
+Jobs ({n})	งานที่กำลังทำ ({n})
+Just a question: nothing was changed. Answered by	ถามคำถามเท่านั้น (ไม่มีการแก้ไขไฟล์) ตอบโดย
+Just ask	ถามคำถามเฉยๆ
+Just look inside	เปิดสำรวจภายในไฟล์
+Work on my project	ทำต่อในโปรเจกต์ของฉันเอง
+Work on a project you already have	พัฒนาต่อยอดในโฟลเดอร์โปรเจกต์ที่คุณมีอยู่แล้ว
+Pick its folder, say what you want, then press Start.	เลือกโฟลเดอร์โปรเจกต์ พิมพ์สิ่งที่ต้องการให้ทำ แล้วกด เริ่มต้น
+Where is your project?	โปรเจกต์ของคุณอยู่ที่ไหน?
+Choose your project's folder…	เลือกโฟลเดอร์โปรเจกต์ของคุณ…
+For example: add a dark mode	ตัวอย่างเช่น: เพิ่มโหมดมืด
+Pick your project's folder first.	กรุณาเลือกโฟลเดอร์โปรเจกต์ของคุณก่อน
+Pick your project's folder	เลือกโฟลเดอร์โปรเจกต์ของคุณ
+That folder is empty. Pick the folder your project's files are in.	โฟลเดอร์นั้นว่างเปล่า กรุณาเลือกโฟลเดอร์ที่มีไฟล์โปรเจกต์ของคุณอยู่
+Keep going without asking	ทำต่ออัตโนมัติโดยไม่ต้องถามอีก
+Keep it	เก็บไว้
+Keep it in the sidebar to open any time, whatever later builds change.	ปักหมุดเก็บไว้ในแถบด้านข้างเพื่อเปิดดูได้ตลอดเวลา โดยไม่ถูกกระทบจากการแก้ไขในรอบถัดๆ ไป
+Keep the build as it is and stop offering to carry on.	เก็บผลลัพธ์ปัจจุบันไว้ตามนี้ และไม่ต้องแสดงปุ่มทำต่ออีก
+Keep this version in the sidebar to open any time.	ปักหมุดเวอร์ชันนี้ไว้ในแถบด้านข้างเพื่อเปิดใช้งานได้ทุกเมื่อ
+Keeps this version exactly as it is now. Later builds can't change or break it, and anything it saves stays with the copy.	เก็บรักษาเวอร์ชันนี้ไว้ตามสภาพปัจจุบันทุกประการ การแก้ไขในรอบถัดไปจะไม่กระทบกับสำเนานี้ และข้อมูลที่ตัวแอปบันทึกจะแยกเก็บไว้เฉพาะในสำเนานี้
+Key saved	บันทึกคีย์เรียบร้อยแล้ว
+Keyed archive	Keyed Archive
+Kind	ประเภท
+Language	ภาษา
+Last: {what}	ล่าสุด: {what}
+Launch an app	เปิดรันแอปบนอุปกรณ์
+Leave a few GB for the rest of your computer.	ควรเหลือพื้นที่แรมไว้สักสองสาม GB สำหรับระบบปฏิบัติการและโปรแกรมอื่น
+Leave a path empty to use the managed install. We never need environment variables.	เว้นว่างไว้เพื่อใช้ตัวที่โปรแกรมจัดการให้ (Managed install) โดยไม่จำเป็นต้องตั้งค่า Environment Variables
+Leave empty to use the one Craft Anything sets up.	เว้นว่างไว้เพื่อใช้ตัวที่ Craft Anything ติดตั้งให้
+Let a project generate assets	อนุญาตให้โปรเจกต์สร้าง Asset ด้วย AI
+Let's go	เริ่มต้นใช้งานเลย
+Lets the builder make realistic 3D models and textures for games, {model} a model, with a {budget} budget per project.	ช่วยให้ Builder สร้างโมเดล 3D และ Texture สำหรับเกมได้โดยอัตโนมัติ ในราคา {model} ต่อโมเดล และจำกัดงบไว้ที่ {budget} ต่อโปรเจกต์
+Library resolution	การเชื่อมโยงไลบรารี
+Light copy: shares big files with the project	สำเนาแบบประหยัดพื้นที่: ใช้ไฟล์ขนาดใหญ่ร่วมกับโปรเจกต์หลัก
+Likeness	ความคล้ายคลึง
+Line up code and behaviour	เทียบเคียงโค้ดกับพฤติกรรมการทำงานจริง
+Line up source with the bundle	เทียบเคียง Source Code กับไฟล์ Bundle
+List Electron pages	แสดงรายการหน้าในแอป Electron
+List JEB units	แสดงรายการยูนิตใน JEB
+List JS runtime targets	แสดงรายการเป้าหมาย JS Runtime
+List a Unity assets file	แสดงรายการในไฟล์ Unity Assets
+List a Unity bundle	แสดงรายการในไฟล์ Unity Bundle
+List a game's archives	แสดงรายการไฟล์ Archive ของเกม
+List a node's event listeners	แสดงรายการ Event Listeners ของโหนด
+List an AI's models	แสดงรายการโมเดลของ AI
+List an Unreal IoStore container	แสดงรายการในคอนเทนเนอร์ Unreal IoStore
+List an Unreal pak	แสดงรายการในไฟล์ Unreal Pak
+List bookmarks	แสดงรายการบุ๊กมาร์ก
+List browser pages	แสดงรายการหน้าเว็บในเบราว์เซอร์
+List documents	แสดงรายการเอกสาร
+List engines	แสดงรายการเอนจินและเครื่องมือ
+List functions	แสดงรายการฟังก์ชัน
+List names	แสดงรายการชื่อ
+List open targets	แสดงรายการเป้าหมายที่เปิดอยู่
+List pinned builds	แสดงรายการ Build ที่ปักหมุดไว้
+List plugins	แสดงรายการปลั๊กอิน
+List project files	แสดงรายการไฟล์ในโปรเจกต์
+List projects	แสดงรายการโปรเจกต์
+List questions about a build	แสดงรายการคำถามเกี่ยวกับ Build
+List radio decoders	แสดงรายการตัวถอดรหัสสัญญาณวิทยุ
+List segments	แสดงรายการ Segments
+List shared Cutter sessions	แสดงรายการเซสชัน Cutter ที่แชร์อยู่
+List strings	แสดงรายการข้อความ
+Live: the project's latest build	ล่าสุด (Live): ผลลัพธ์ล่าสุดของโปรเจกต์
+Load a picture	โหลดรูปภาพ
+Load a screenshot	โหลดภาพหน้าจอ
+Load model options	โหลดตัวเลือกโมเดล
+Loading…	กำลังโหลด…
+Log	ล็อกการทำงาน
+Look again	ค้นหาอีกครั้ง
+Look at a game	สำรวจไฟล์เกม
+Look at a website	สำรวจเว็บไซต์
+Look at the game	เปิดดูข้อมูลเกม
+Look for AI on this computer	ค้นหา AI ในเครื่องนี้
+Look for game engines	ค้นหา Game Engines ในเครื่อง
+Look for projects again	ค้นหาโปรเจกต์อีกครั้ง
+Looked at everything	ตรวจสอบครบทุกส่วนแล้ว
+Looked at part of it	ตรวจสอบบางส่วนแล้ว
+Looked at {a} of {b}	ตรวจสอบแล้ว {a} จาก {b}
+Looking for AI on this computer…	กำลังค้นหา AI ในเครื่องนี้…
+Looking for game engines on this computer…	กำลังค้นหา Game Engines ในเครื่องนี้…
+Looking for the game's files…	กำลังค้นหาไฟล์ของเกม…
+Looking inside needs Deep mode	การตรวจสอบภายในไฟล์ต้องใช้โหมด Deep
+Looking inside software you own or are allowed to examine is normal and often protected (learning, compatibility, security). Saying why helps you keep to it; it stays on this computer.	การศึกษากลไกภายในซอฟต์แวร์ที่คุณเป็นเจ้าของหรือได้รับอนุญาตเป็นเรื่องปกติในการเรียนรู้ การทำให้ระบบทำงานร่วมกัน และการวิจัยความปลอดภัย ข้อมูลที่ระบุนี้จะเก็บไว้ในเครื่องของคุณเท่านั้น
+Looking on this computer…	กำลังค้นหาในเครื่องนี้…
+Low	ต่ำ
+Mach-O structure	โครงสร้างไฟล์ Mach-O
+Made a copy: {name}	สร้างสำเนาแล้ว: {name}
+Made with fal.ai and paid from your account: {model} a 3D model, {picture} a picture. Off, the game is built without them.	สร้างด้วย fal.ai โดยหักค่าใช้จ่ายจากบัญชีของคุณ: โมเดล 3D ชิ้นละ {model} และรูปภาพละ {picture} หากปิดไว้ เกมจะถูกสร้างโดยไม่ใช้บริการนี้
+Made with {engine}	สร้างด้วย {engine}
+Made without looking inside the original.	สร้างขึ้นใหม่โดยไม่ได้เปิดอ่านโค้ดภายในของต้นฉบับ
+Make a game that plays like this	สร้างเกมที่มีรูปแบบการเล่นแบบนี้
+Make a simpler version of this game	สร้างเกมนี้ในเวอร์ชันที่เรียบง่ายขึ้น
+Make my own version	สร้างเวอร์ชันของฉันเอง
+Make my own version of this app	สร้างแอปนี้ในเวอร์ชันของฉันเอง
+Making my own thing talk to something else.	สร้างโปรแกรมของฉันให้เชื่อมต่อหรือทำงานร่วมกับระบบอื่นได้
+Many source files packed into one big file so an app or web page loads faster.	การรวมไฟล์ Source Code หลายไฟล์เข้าเป็นไฟล์ใหญ่ไฟล์เดียว เพื่อให้แอปหรือหน้าเว็บโหลดได้เร็วขึ้น
+Map a HarmonyOS app	วิเคราะห์โครงสร้างแอป HarmonyOS
+Map a page's module graph	วิเคราะห์กราฟโมดูลของหน้าเว็บ
+Map an Android app	วิเคราะห์โครงสร้างแอป Android
+Map an Apple app	วิเคราะห์โครงสร้างแอป Apple
+Markdown	Markdown
+Match functions between two builds	จับคู่เปรียบเทียบฟังก์ชันระหว่างสอง Builds
+Match my pictures	ความเหมือนเมื่อเทียบกับรูปภาพของฉัน
+Match static code to what ran	เทียบเคียงโค้ดกับส่วนที่ถูกรันจริง
+Maximise	ขยายเต็มจอ
+May I run "{title}"?	อนุญาตให้รัน "{title}" หรือไม่?
+May I {action}?	อนุญาตให้ {action} หรือไม่?
+Measure which code ran	วัดผลว่าโค้ดส่วนใดทำงานบ้าง
+Medium	ปานกลาง
+Memory for Ghidra	หน่วยความจำสำหรับ Ghidra
+Minimise	ย่อหน้าต่าง
+Mode	โหมดการใช้งาน
+Text bigger or smaller: Ctrl/⌘ + and Ctrl/⌘ −. Ctrl/⌘ 0 resets it.	ปรับขนาดตัวอักษร: Ctrl/⌘ + และ Ctrl/⌘ − กด Ctrl/⌘ 0 เพื่อคืนค่าเดิม
+Model	โมเดล
+Model options	ตัวเลือกโมเดล
+Model: {model}	โมเดล: {model}
+Modules	โมดูล
+More detail	รายละเอียดเพิ่มเติม
+More makes a big program's first look faster.	การเพิ่มหน่วยความจำช่วยให้วิเคราะห์โปรแกรมขนาดใหญ่ในครั้งแรกได้เร็วขึ้น
+More memory makes Ghidra's first look at a big program faster; leave some for the rest of the computer. Used from the next time Ghidra starts.	การเพิ่มหน่วยความจำช่วยให้ Ghidra วิเคราะห์โปรแกรมขนาดใหญ่ในครั้งแรกได้เร็วขึ้น (ควรเผื่อแรมบางส่วนไว้ให้ระบบด้วย) โดยมีผลตั้งแต่การเริ่ม Ghidra ครั้งถัดไป
+Name (optional)	ชื่อ (ไม่บังคับ)
+Name an address	ตั้งชื่อให้ Address
+Name at address	ชื่อที่ตำแหน่ง Address
+Name many addresses	ตั้งชื่อให้หลาย Addresses พร้อมกัน
+Names the program's author gave to functions or variables that survived in the file.	ชื่อที่ผู้พัฒนาโปรแกรมตั้งให้กับฟังก์ชันหรือตัวแปร ซึ่งยังคงอยู่ในไฟล์
+Needs a fal.ai key. Until then the game is built without them.	ต้องใช้ API Key ของ fal.ai หากยังไม่ได้ตั้งค่า เกมจะถูกสร้างโดยไม่ใช้ Asset จาก AI
+Needs you	รอการตัดสินใจจากคุณ
+Network	เครือข่าย
+New	สร้างใหม่
+New project	โปรเจกต์ใหม่
+New projects go in	โฟลเดอร์เก็บโปรเจกต์ใหม่
+Next address	Address ถัดไป
+No AI (built-in engines only)	ไม่ใช้ AI (ใช้เฉพาะเอนจินวิเคราะห์ในตัว)
+No AI brain is set up, so answers come straight from the built-in engines. Add one any time for plain-words explanations.	ยังไม่ได้ตั้งค่า AI คำตอบจึงมาจากเอนจินวิเคราะห์ในตัวโดยตรง คุณสามารถเพิ่ม AI ได้ทุกเมื่อเพื่อให้ช่วยอธิบายด้วยภาษาที่เข้าใจง่าย
+No AI for now	ยังไม่ใช้ AI ในตอนนี้
+No AI is set up yet. The built-in engines still work; an AI adds plain-words answers.	ยังไม่ได้ตั้งค่า AI เอนจินวิเคราะห์ในตัวยังทำงานได้ตามปกติ แต่การเพิ่ม AI จะช่วยอธิบายผลลัพธ์เป็นภาษาที่เข้าใจง่าย
+No Unreal or Unity archives were found. Pick the folder the game is installed in.	ไม่พบไฟล์ข้อมูลของ Unreal หรือ Unity กรุณาเลือกโฟลเดอร์ที่ติดตั้งเกมไว้
+No coding agent was found on this computer yet.	ยังไม่พบ Coding Agent ในเครื่องนี้
+No evidence yet	ยังไม่มีบันทึกหลักฐาน
+No game files here	ไม่พบไฟล์เกมในโฟลเดอร์นี้
+No jobs yet. Long tasks show their progress here, and you can cancel them.	ยังไม่มีงานที่กำลังรัน งานที่ใช้เวลานานจะแสดงความคืบหน้าที่นี่และสามารถกดยกเลิกได้
+No matches	ไม่พบรายการที่ตรงกัน
+No open questions	ไม่มีคำถามที่ค้างอยู่
+No plugins yet.	ยังไม่มีปลั๊กอิน
+No result yet	ยังไม่มีผลลัพธ์
+No targets	ยังไม่ได้เปิดไฟล์เป้าหมาย
+No tool named {tool}	ไม่พบเครื่องมือชื่อ {tool}
+None	ไม่มี
+None yet. Screenshots help it look right.	ยังไม่มีรูปภาพ การแนบภาพหน้าจอจะช่วยให้สร้างออกมาได้ตรงตามต้องการยิ่งขึ้น
+Not allowed	ไม่อนุญาต
+Not allowed.	ไม่อนุญาต
+Not available yet	ยังไม่พร้อมใช้งาน
+Not compared yet: {what}	ยังไม่ได้เปรียบเทียบ: {what}
+Not installed	ยังไม่ได้ติดตั้ง
+Not now	ไว้ทีหลัง
+Nothing allowed yet.	ยังไม่มีรายการที่อนุญาตไว้
+Nothing found	ไม่พบข้อมูล
+Nothing inside it is read.	ไม่มีการอ่านโค้ดหรือไฟล์ภายในต้นฉบับเลย
+Nothing inside it is read; Craft Anything works from what you can see. Your version gets its own art.	ไม่มีการอ่านโค้ดภายในต้นฉบับ Craft Anything จะทำงานจากสิ่งที่มองเห็นภายนอก และสร้างกราฟิกชุดใหม่สำหรับเวอร์ชันของคุณเอง
+Nothing inside the original is read: not its code, files or page source. Craft Anything works from what you can see: pictures, the page as a visitor sees it, and watching it run.	ไม่มีการอ่านข้อมูลภายในต้นฉบับเลย ไม่ว่าจะเป็นโค้ด ไฟล์ หรือ Source ของหน้าเว็บ Craft Anything จะทำงานจากสิ่งที่เห็นภายนอก เช่น รูปภาพ หน้าเว็บที่แสดงผล และการสังเกตขณะโปรแกรมทำงาน
+Nothing made yet. What you make shows up here.	ยังไม่มีโปรเจกต์ที่สร้าง สิ่งที่คุณสร้างจะแสดงที่นี่
+Nothing matches the filter.	ไม่มีรายการที่ตรงกับตัวกรอง
+Nothing matches.	ไม่มีรายการที่ตรงกัน
+Nothing new for {time}. Long steps can be quiet; if it stays like this, press Pause.	ไม่มีความเคลื่อนไหวมา {time} แล้ว ขั้นตอนที่ซับซ้อนอาจใช้เวลานาน หากค้างนานเกินไปสามารถกด หยุดชั่วคราว ได้
+Nothing open	ยังไม่ได้เปิดไฟล์ใดๆ
+Nothing open yet	ยังไม่ได้เปิดไฟล์หรือแอปใดๆ
+Nothing selected	ยังไม่ได้เลือกรายการ
+Nothing to show	ไม่มีข้อมูลให้แสดง
+Nothing uses it until it's on again; it keeps its key.	ระบบจะไม่เรียกใช้จนกว่าจะเปิดอีกครั้ง โดยคีย์ที่บันทึกไว้จะยังอยู่ครบ
+Now	ตอนนี้
+Now: {what} ({time})	กำลังทำ: {what} ({time})
+Objective-C classes	คลาส Objective-C
+Objective-C protocols	โปรโตคอล Objective-C
+Observe a JS runtime	สังเกตการณ์ทำงานของ JS Runtime
+Of this, {cost} was charged to an API key.	ในจำนวนนี้ คิดเป็นค่าใช้จ่ายผ่าน API Key {cost}
+Off	ปิด
+Ollama or LM Studio on another computer, or any service that speaks the OpenAI API.	Ollama หรือ LM Studio บนคอมพิวเตอร์เครื่องอื่น หรือบริการใดก็ได้ที่รองรับ OpenAI API
+On	เปิด
+One line, in plain words. It stays on this computer and is never sent anywhere.	ระบุสั้นๆ บรรทัดเดียว ข้อมูลนี้จะเก็บไว้ในเครื่องนี้เท่านั้นและไม่ถูกส่งออกไปที่ใด
+One-shot instrumentation	การทำ Instrumentation แบบครั้งเดียว
+Only for Ghidra. Empty = managed.	ใช้เฉพาะกับ Ghidra เท่านั้น (เว้นว่าง = ใช้ตัวที่โปรแกรมจัดการให้)
+Only its name changes; its folder stays where it is.	เปลี่ยนเฉพาะชื่อที่แสดงเท่านั้น ส่วนโฟลเดอร์จะยังอยู่ที่เดิม
+Only take pictures out of games you made, or whose owner allows it. A game's art is usually protected by copyright and by the game's licence.	ดึงรูปภาพเฉพาะจากเกมที่คุณสร้างเองหรือได้รับอนุญาตจากเจ้าของสิทธิ์เท่านั้น เนื่องจากกราฟิกในเกมมักได้รับความคุ้มครองตามลิขสิทธิ์
+Only the pin goes; the project and its app stay as they are.	ลบเฉพาะหมุดที่ปักไว้เท่านั้น ส่วนตัวโปรเจกต์และแอปจะยังคงอยู่ตามเดิม
+Open	เปิด
+Open "Show me the proof" to see the exact code we found, and how sure we are.	กดเปิด "แสดงหลักฐานอ้างอิง" เพื่อดูตำแหน่งโค้ดที่ตรวจพบพร้อมระดับความเชื่อมั่น
+Open Ghidra's release page	เปิดหน้าดาวน์โหลดของ Ghidra
+Open Unity Hub	เปิด Unity Hub
+Open a calculator app and find the code behind one button.	ลองเปิดแอปเครื่องคิดเลขแล้วค้นหาโค้ดการทำงานเบื้องหลังปุ่มกดปุ่มหนึ่ง
+Open a file in JEB	เปิดไฟล์ใน JEB
+Open a file or drop one here.	เปิดไฟล์ หรือลากไฟล์มาวางที่นี่
+Open a file…	เปิดไฟล์…
+Open a folder or app bundle	เปิดโฟลเดอร์หรือ App Bundle
+Open a folder or app bundle…	เปิดโฟลเดอร์หรือ App Bundle…
+Open a folder…	เปิดโฟลเดอร์…
+Open a pinned build	เปิด Build ที่ปักหมุดไว้
+Open a project's folder	เปิดโฟลเดอร์ของโปรเจกต์
+Open a website	เปิดเว็บไซต์
+Open an app or file	เปิดแอปหรือไฟล์
+Open an engine's app	เปิดโปรแกรมของเอนจิน
+Open another copy	เปิดอีกหน้าต่างหนึ่ง
+Open another target	เปิดไฟล์เป้าหมายอื่น
+Open files, folders or apps; you can have several open at once.	เปิดไฟล์ โฟลเดอร์ หรือแอปพลิเคชัน (สามารถเปิดพร้อมกันหลายรายการได้)
+Open folder	เปิดโฟลเดอร์
+Open in the workbench	เปิดดูในหน้า Workbench
+Open it	เปิดเลย
+Open log	เปิดไฟล์ล็อก
+Open one of the files inside it to see its bytes.	เลือกเปิดไฟล์ย่อยภายในโฟลเดอร์เพื่อดูข้อมูลไบต์
+Open questions	คำถามที่รอคำตอบ
+Open something	เปิดไฟล์หรือโฟลเดอร์
+Open something first: drop a file or app here, or choose "Just look inside" on New project. Then I can look inside it.	กรุณาเปิดไฟล์หรือแอปก่อน: ลากไฟล์มาวางที่นี่ หรือเลือก "เปิดสำรวจภายในไฟล์" ในหน้าโปรเจกต์ใหม่ เพื่อให้ระบบเริ่มวิเคราะห์
+Open something to start	เปิดไฟล์หรือแอปเพื่อเริ่มต้น
+Open the Epic Games Launcher	เปิด Epic Games Launcher
+Open the app	เปิดแอป
+Open the app you're curious about.	เลือกเปิดแอปพลิเคชันที่คุณอยากรู้การทำงาน
+Open the download page	เปิดหน้าดาวน์โหลด
+Open the folder	เปิดโฟลเดอร์
+Open the installer app	เปิดโปรแกรมติดตั้ง
+Open the website	เปิดเว็บไซต์
+Open {name}	เปิด {name}
+Opened {name}	เปิด {name} แล้ว
+Opened {name}. Taking a first look…	เปิด {name} แล้ว กำลังตรวจสอบเบื้องต้น…
+Opened {}	เปิด {} แล้ว
+Opening {name}…	กำลังเปิด {name}…
+Open…	เปิด…
+Or type your answer…	หรือพิมพ์คำตอบของคุณ…
+Original	ต้นฉบับ
+Other pages of a website studied and compared besides the one you gave.	หน้าอื่นๆ ของเว็บไซต์ที่จะถูกศึกษาและเปรียบเทียบเพิ่มเติมจากหน้าแรกที่คุณระบุ
+Overview	ภาพรวม
+Packet capture overview	ภาพรวมไฟล์บันทึกแพ็กเก็ต
+Packet fields	ฟิลด์ข้อมูลในแพ็กเก็ต
+Page through evidence	เปิดดูรายการหลักฐานทีละหน้า
+Part of the app got stuck, so it was stopped and the rest carried on. Your work is kept.	บางส่วนของโปรแกรมเกิดอาการค้าง ระบบจึงหยุดส่วนนั้นเพื่อให้ส่วนที่เหลือทำงานต่อได้ โดยงานของคุณยังอยู่ครบ
+Part of the app is stuck. Restarting clears it, and your work is kept.	บางส่วนของโปรแกรมกำลังค้าง การรีสตาร์ทจะช่วยเคลียร์สถานะนี้โดยที่งานของคุณยังถูกบันทึกไว้ครบถ้วน
+Part of this screen hit a bug and was skipped. Your work is safe.	บางส่วนของหน้าจอนี้พบข้อผิดพลาดและถูกข้ามไป งานของคุณยังคงปลอดภัย
+Paste pictures	วางรูปภาพจากคลิปบอร์ด
+Paste your API key (kept in your system keychain)	วาง API Key ของคุณ (จัดเก็บใน Keychain ของระบบ)
+Paste your {name} key	วางคีย์ {name} ของคุณ
+Path	พาธ
+Pause	หยุดชั่วคราว
+Pausing…	กำลังหยุดชั่วคราว…
+Pause the build first, then delete the project.	กรุณาหยุดการ Build ชั่วคราวก่อน แล้วจึงลบโปรเจกต์
+Pause the build first.	กรุณาหยุดการ Build ชั่วคราวก่อน
+Paused	หยุดชั่วคราวแล้ว
+Paused.	หยุดชั่วคราวแล้ว
+Pick a folder with projects in it	เลือกโฟลเดอร์ที่มีโปรเจกต์อยู่ภายใน
+Pick a game's folder	เลือกโฟลเดอร์ของเกม
+Pick another folder…	เลือกโฟลเดอร์อื่น…
+Pick another game	เลือกเกมอื่น
+Pick something on the left	เลือกรายการจากแถบด้านซ้าย
+Pick the app or game folder	เลือกโฟลเดอร์ของแอปหรือเกม
+Pick the app, game or file to rebuild	เลือกแอป เกม หรือไฟล์ที่ต้องการนำมาสร้างใหม่
+Pick the folder for this project	เลือกโฟลเดอร์สำหรับเก็บโปรเจกต์นี้
+Pick the game's folder	เลือกโฟลเดอร์ที่ติดตั้งเกม
+Picture a program's window	จับภาพหน้าต่างของโปรแกรม
+Picture model	โมเดลสร้างรูปภาพ
+Pictures	รูปภาพ
+Pictures can't be saved from IoStore containers yet; you can see what's inside.	ยังไม่รองรับการบันทึกรูปภาพออกจากคอนเทนเนอร์ IoStore โดยตรง แต่คุณสามารถดูรายการไฟล์ภายในได้
+Pictures of the original	รูปภาพของต้นฉบับ
+Pieces of text stored inside a program, like messages, web addresses or file names.	ข้อความต่างๆ ที่เก็บไว้ภายในโปรแกรม เช่น ข้อความแจ้งเตือน, URL หรือชื่อไฟล์
+Pin a build	ปักหมุด Build
+Pin a project's build	ปักหมุด Build ของโปรเจกต์
+Pin it	ปักหมุดไว้
+Pin name	ชื่อหมุด
+Pin removed.	เอาหมุดออกแล้ว
+Pin this build	ปักหมุด Build นี้
+Pinned	ปักหมุดแล้ว
+Pinned builds	Build ที่ปักหมุดไว้
+Pinned: {name}. Open it from the sidebar any time.	ปักหมุด {name} แล้ว สามารถเปิดได้จากแถบด้านข้างตลอดเวลา
+Plain words, big buttons, and I'll explain everything.	ใช้ภาษาเข้าใจง่าย ปุ่มขนาดใหญ่ พร้อมคำอธิบายทุกขั้นตอน
+Plain words, short sentences, and every technical word explained.	ใช้ถ้อยคำเข้าใจง่าย ประโยคกระชับ พร้อมอธิบายความหมายของคำศัพท์เทคนิคทุกคำ
+Plan	แผนการทำงาน
+Plan connecting agent apps	วางแผนการเชื่อมต่อแอป Agent
+Play a project's result	เปิดรันผลลัพธ์ของโปรเจกต์
+Play the game	เล่นเกม
+Plugin added. Read its tools to start using them.	เพิ่มปลั๊กอินแล้ว กดอ่านรายการเครื่องมือของปลั๊กอินเพื่อเริ่มใช้งาน
+Plugin arguments	อาร์กิวเมนต์ของปลั๊กอิน
+Plugin command or address	คำสั่งรันหรือ URL ของปลั๊กอิน
+Plugin id	รหัสปลั๊กอิน
+Plugin removed.	ลบปลั๊กอินแล้ว
+Plugins	ปลั๊กอิน
+Plugins add tools Craft Anything offers as its own: MCP servers (a command or an address; read their tools after adding) or WebAssembly components (a .wasm file, which can't touch your files or the network).	ปลั๊กอินช่วยเพิ่มเครื่องมือให้ Craft Anything เรียกใช้งานได้: รองรับทั้ง MCP Server (ระบุคำสั่งหรือ URL แล้วกดอ่านเครื่องมือหลังเพิ่มเสร็จ) และคอมโพเนนต์ WebAssembly (ไฟล์ .wasm ซึ่งทำงานใน Sandbox ไม่แตะต้องไฟล์หรือเครือข่ายของคุณ)
+Plugins added here always ask before each call.	ปลั๊กอินที่เพิ่มในหน้านี้จะถามขออนุญาตก่อนเรียกใช้งานทุกครั้ง
+Plugins read. Their new tools are offered from the next start.	อ่านข้อมูลปลั๊กอินเรียบร้อยแล้ว เครื่องมือใหม่จะพร้อมใช้งานในการเปิดโปรแกรมครั้งถัดไป
+Preserving software that's no longer supported.	อนุรักษ์และปรับปรุงซอฟต์แวร์เก่าที่เลิกพัฒนาแล้วให้ใช้งานต่อได้
+Preview a project's website	ดูตัวอย่างเว็บไซต์ของโปรเจกต์
+Preview the website	ดูตัวอย่างเว็บไซต์
+Previous address	Address ก่อนหน้า
+Program: found automatically	โปรแกรม: ตรวจพบอัตโนมัติ
+Program: {path}	โปรแกรม: {path}
+Programs (native code)	โปรแกรม (Native code)
+Progress	ความคืบหน้า
+Project details	รายละเอียดโปรเจกต์
+Project name	ชื่อโปรเจกต์
+Projects	โปรเจกต์
+Projects and builds	โปรเจกต์และการ Build
+Property list	Property List
+Pseudo-C	Pseudo-C
+Purpose	วัตถุประสงค์
+Raise the asset budget	เพิ่มงบประมาณสร้าง Asset
+Raise the budget by {amount}	เพิ่มงบประมาณอีก {amount}
+Raw machine code	Machine code ดิบ
+Read AI settings	อ่านการตั้งค่า AI
+Read a Unity game's IL2CPP metadata	อ่านข้อมูลเมตาดาต้า IL2CPP ของเกม Unity
+Read a game's files	อ่านไฟล์ของเกม
+Read a project file	อ่านไฟล์ในโปรเจกต์
+Read a setting	อ่านค่าการตั้งค่า
+Read a text file	อ่านไฟล์ข้อความ
+Read an app's screen	อ่านข้อมูลหน้าจอของแอป
+Read bytes	อ่านข้อมูลไบต์
+Read comment	อ่านคอมเมนต์
+Read inline comment	อ่านคอมเมนต์ในบรรทัด
+Read its tools	อ่านรายการเครื่องมือ
+Read pinned builds	อ่านรายการ Build ที่ปักหมุดไว้
+Read projects	อ่านรายการโปรเจกต์
+Read the journal	อ่านบันทึกการทำงาน
+Read the plugin's tools	อ่านรายการเครื่องมือของปลั๊กอิน
+Read the project	อ่านข้อมูลโปรเจกต์
+Reading what's inside…	กำลังอ่านข้อมูลภายในไฟล์…
+Ready	พร้อมใช้งาน
+Ready: {what} is on this computer.	พร้อมใช้งาน: พบ {what} ในเครื่องนี้แล้ว
+Reasoning	การให้เหตุผล
+Rebuild status	สถานะการสร้างใหม่
+Record a finding	บันทึกข้อค้นพบ
+Record a hypothesis	บันทึกสมมติฐาน
+Record an open question	บันทึกคำถามที่รอตรวจสอบ
+Recover readable sources	กู้คืน Source Code ที่อ่านเข้าใจได้
+Recreate it with darker colours	สร้างใหม่โดยใช้โทนสีเข้มขึ้น
+Recreate just its main feature	สร้างใหม่เฉพาะฟีเจอร์หลัก
+Recreate this website	สร้างเว็บไซต์นี้ขึ้นใหม่
+Recreated games are built with the original's own engine when it's here (Unity, Unreal or Godot), else Unity, and Rust as the last resort.	เกมที่สร้างใหม่จะใช้เอนจินเดียวกับต้นฉบับหากมีติดตั้งไว้ในเครื่อง (Unity, Unreal หรือ Godot) หากไม่มีจะใช้ Unity หรือใช้ Rust เป็นทางเลือกสุดท้าย
+References to a name	จุดที่อ้างอิงถึงชื่อนี้
+Refining rounds	จำนวนรอบการปรับปรุงแก้ไข
+Refresh plugins	รีเฟรชปลั๊กอิน
+Regions of a program file, each with one purpose: code, text, pictures, settings.	ส่วนย่อยต่างๆ ภายในไฟล์โปรแกรม ซึ่งแบ่งตามหน้าที่ เช่น โค้ด, ข้อความ, รูปภาพ หรือการตั้งค่า
+Reload	โหลดใหม่
+Remember permission	จำการอนุญาตนี้ไว้
+Remove	นำออก
+Remove a pin	เอาหมุดออก
+Remove a pinned build	ลบ Build ที่ปักหมุดไว้
+Remove a plugin	ลบปลั๊กอิน
+Remove an AI	ลบรายการ AI
+Remove an app	ถอนการติดตั้งแอป
+Remove an asset key	ลบคีย์สำหรับสร้าง Asset
+Remove bookmark	ลบบุ๊กมาร์ก
+Remove it	นำออก
+Remove it and its key	ลบรายการนี้พร้อมคีย์ที่บันทึกไว้
+Remove {name}	นำ {name} ออก
+Remove {name}?	ต้องการนำ {name} ออกหรือไม่?
+Remove…	นำออก…
+Rename	เปลี่ยนชื่อ
+Rename a pinned build	เปลี่ยนชื่อ Build ที่ปักหมุดไว้
+Rename a project	เปลี่ยนชื่อโปรเจกต์
+Rename the pin	เปลี่ยนชื่อหมุด
+Rename the project	เปลี่ยนชื่อโปรเจกต์
+Rename…	เปลี่ยนชื่อ…
+Reset	รีเซ็ต
+Resolve a call	ค้นหาเป้าหมายของการเรียกฟังก์ชัน
+Resolved	หาคำตอบได้แล้ว
+Resources	Resources
+Restart	รีสตาร์ท
+Restore	คืนค่าเดิม
+Result	ผลลัพธ์
+Resume a Frida session	ทำต่อในเซสชัน Frida
+Rizin command	คำสั่ง Rizin
+Rizin debug command	คำสั่งดีบัก Rizin
+Rizin debug session status	สถานะเซสชันดีบัก Rizin
+Rough guide:	คำแนะนำคร่าวๆ:
+Run	รัน
+Run a Frida script	รันสคริปต์ Frida
+Run a build command	รันคำสั่ง Build
+Run a scripted Electron session	รันเซสชันตรวจสอบ Electron แบบสคริปต์
+Run a scripted web session	รันเซสชันตรวจสอบเว็บแบบสคริปต์
+Run a tool from the command palette (Ctrl/⌘ K), or pick a finding in the Evidence panel.	กดเลือกเครื่องมือจาก Command Palette (Ctrl/⌘ K) หรือคลิกเลือกข้อค้นพบในแถบ Evidence
+Run and watch a program	รันและสังเกตการทำงานของโปรแกรม
+Run to study	รันโปรแกรมเพื่อศึกษาพฤติกรรม
+Running	กำลังรัน
+Running processes	โปรเซสที่กำลังทำงานอยู่
+Running programs	โปรแกรมที่กำลังทำงาน
+Running {id}	กำลังรัน {id}
+Runs its tools without asking	อนุญาตให้รันเครื่องมือได้โดยไม่ต้องถามซ้ำ
+Runs the first-run steps next time.	แสดงหน้าต้อนรับเริ่มต้นอีกครั้งในการเปิดโปรแกรมรอบถัดไป
+Rust program details	รายละเอียดโปรแกรมภาษา Rust
+SHA-256	SHA-256
+SQLite database contents	ข้อมูลภายในฐานข้อมูล SQLite
+Safety	ความปลอดภัย
+Save	บันทึก
+Save a picture	บันทึกรูปภาพ
+Save a report	บันทึกรายงาน
+Save an asset key	บันทึกคีย์สำหรับสร้าง Asset
+Save picture	บันทึกรูปภาพ
+Save settings	บันทึกการตั้งค่า
+Save the key	บันทึกคีย์
+Save the picture	บันทึกรูปภาพนี้
+Save the report	บันทึกรายงานนี้
+Saved	บันทึกแล้ว
+Saved in	บันทึกไว้ที่
+Saves space: copies the program and code, and shares dependencies and media with the project. A shared file rewritten in place changes here too.	ช่วยประหยัดพื้นที่: คัดลอกเฉพาะตัวโปรแกรมและโค้ด ส่วนไฟล์ไลบรารีและสื่อขนาดใหญ่จะใช้ร่วมกับโปรเจกต์หลัก (หากไฟล์ที่ใช้ร่วมกันถูกเขียนทับ ข้อมูลในสำเนานี้จะเปลี่ยนตามด้วย)
+Say what you want	บอกสิ่งที่คุณต้องการ
+Say what you want first.	กรุณาระบุสิ่งที่คุณต้องการก่อน
+This applies once you choose something to recreate above.	ตัวเลือกนี้มีผลเมื่อคุณเลือกสิ่งที่จะสร้างใหม่ด้านบน
+Say what you want to make, or drop an app or file on the window to look inside it. Everything runs in Clean room mode unless you switch on Deep.	พิมพ์สิ่งที่คุณต้องการสร้าง หรือลากแอป/ไฟล์มาวางในหน้าต่างเพื่อสำรวจการทำงาน โดยระบบจะทำงานในโหมด Clean room เสมอจนกว่าคุณจะสลับเป็นโหมด Deep
+Screenshot	ภาพหน้าจอ
+Screenshot a page	จับภาพหน้าจอเว็บเพจ
+Screenshots of how it should look. The builder opens each one and matches it.	ภาพหน้าจอตัวอย่างที่ต้องการให้เป็น Builder จะเปิดดูแต่ละภาพและปรับหน้าตาให้ตรงกัน
+Search for bytes	ค้นหาลำดับไบต์
+Search functions	ค้นหาฟังก์ชัน
+Search strings	ค้นหาข้อความ
+Sections	Sections
+Security research on software I'm allowed to examine.	วิจัยด้านความปลอดภัยกับซอฟต์แวร์ที่ฉันได้รับอนุญาตให้ตรวจสอบ
+See how a page is built: its layout, styles, scripts and the requests it makes.	ดูโครงสร้างของหน้าเว็บ: เลย์เอาต์, สไตล์ CSS, สคริปต์ และคำขอเครือข่ายที่หน้าเว็บเรียกใช้
+See how a program works: what it does, what it talks to, what's inside.	ดูการทำงานของโปรแกรม: ทำหน้าที่อะไร ติดต่อกับระบบใด และมีส่วนประกอบอะไรอยู่ข้างในบ้าง
+See what a game packs and save its pictures as PNG files. Only for games you made, or whose owner lets you.	ดูไฟล์ที่บรรจุอยู่ในเกมและบันทึกรูปภาพออกมาเป็นไฟล์ PNG (ใช้เฉพาะกับเกมที่คุณสร้างเองหรือได้รับอนุญาตจากเจ้าของสิทธิ์เท่านั้น)
+See what a game packs, and save its pictures as PNG files.	ดูไฟล์ที่บรรจุอยู่ในเกม และบันทึกรูปภาพออกมาเป็นไฟล์ PNG
+See what a stand-in was asked	ดูรายการคำขอที่ถูกส่งมายัง Backend จำลอง
+See which servers an app talks to, and what it says.	ดูว่าแอปติดต่อกับเซิร์ฟเวอร์ใดบ้าง และรับส่งข้อมูลอะไร
+Seen it	พบโดยตรง
+Seen it: read directly from the file, page or capture.	พบโดยตรง: อ่านค่าได้โดยตรงจากไฟล์ หน้าเว็บ หรือข้อมูลที่บันทึกได้จริง
+Selected	ที่เลือกไว้
+Selection	รายการที่เลือก
+Send	ส่ง
+Send (Enter)	ส่ง (Enter)
+Send now	ส่งทันที
+Server address	ที่อยู่เซิร์ฟเวอร์
+Session status	สถานะเซสชัน
+Set a project's asset budget	ตั้งงบประมาณสร้าง Asset ของโปรเจกต์
+Set an AI's folder	กำหนดโฟลเดอร์ข้อมูลของ AI
+Set an AI's program	กำหนดพาธโปรแกรมของ AI
+Set model options	ตั้งค่าตัวเลือกโมเดล
+Set one up	ตั้งค่าใช้งาน
+Set up a brain…	ตั้งค่า AI…
+Set up a builder	ตั้งค่าตัวสร้างโปรเจกต์
+Settings	ตั้งค่า
+Show a build's activity	แสดงกิจกรรมของการ Build
+Show a project	แสดงข้อมูลโปรเจกต์
+Show folder	เปิดดูโฟลเดอร์
+Show me everything	แสดงเครื่องมือทั้งหมด (โหมดขั้นสูง)
+Show me the proof	แสดงหลักฐานอ้างอิง
+Show model options	แสดงตัวเลือกโมเดล
+Show pinned builds	แสดง Build ที่ปักหมุดไว้
+Show settings	แสดงการตั้งค่า
+Show the answer	แสดงคำตอบ
+Show the console	แสดงหน้าต่าง Console
+Show the folder	เปิดดูโฟลเดอร์
+Show the ones that are met	แสดงรายการที่ผ่านเกณฑ์แล้ว
+Show the sidebar	แสดงแถบด้านข้าง
+Show the welcome again	แสดงหน้าต้อนรับเริ่มต้นอีกครั้ง
+Sign in and add the Unity Editor	ลงชื่อเข้าใช้และติดตั้ง Unity Editor
+Sign in and install Unreal Engine	ลงชื่อเข้าใช้และติดตั้ง Unreal Engine
+Simple	เข้าใจง่าย
+Simple: say what you want and it's handled for you. Advanced: every tool, the evidence and the logs.	Simple (เข้าใจง่าย): แค่บอกสิ่งที่ต้องการแล้วระบบจัดการให้ทั้งหมด · Advanced (ขั้นสูง): แสดงเครื่องมือทุกชิ้น รายการหลักฐาน และล็อกอย่างละเอียด
+Since Craft Anything opened.	นับตั้งแต่เปิดโปรแกรม Craft Anything ครั้งนี้
+Size	ขนาด
+Skip setup	ข้ามการตั้งค่าเริ่มต้น
+Smart contract interface	อินเทอร์เฟซ Smart Contract
+Software I made, bought, or have permission to examine.	ซอฟต์แวร์ที่ฉันสร้างเอง ซื้อมาอย่างถูกต้อง หรือได้รับอนุญาตให้ตรวจสอบ
+Solana program (sBPF)	โปรแกรม Solana (sBPF)
+Some plugins couldn't be read:	ไม่สามารถอ่านข้อมูลบางปลั๊กอินได้:
+Something a program borrows from the operating system or a library, like "open a file".	ฟังก์ชันหรือบริการที่โปรแกรมเรียกใช้จากระบบปฏิบัติการหรือไลบรารีภายนอก เช่น "เปิดไฟล์"
+Something a program or library offers for other programs to use.	ฟังก์ชันหรือบริการที่โปรแกรมหรือไลบรารีเปิดให้โปรแกรมอื่นเรียกใช้งานได้
+Source	แหล่งที่มา
+Standard	มาตรฐาน
+Start	เริ่มต้น
+Start a Frida session	เริ่มเซสชัน Frida
+Start a GDB session	เริ่มเซสชัน GDB
+Start a Rizin debug session	เริ่มเซสชันดีบัก Rizin
+Start a rebuild	เริ่มการสร้างโปรเจกต์ใหม่
+Start a stand-in backend	เริ่มรัน Backend จำลอง
+Start an activity	สั่งเปิด Activity บน Android
+Start building	เริ่มสร้างโปรเจกต์
+Start from them	ใช้เป็นต้นแบบตั้งต้น
+Start it	เปิดรันเลย
+Start with Simple mode; you can set up AI later in Settings.	เริ่มต้นด้วยโหมดเข้าใจง่าย โดยคุณสามารถตั้งค่า AI เพิ่มเติมได้ภายหลังในหน้าตั้งค่า
+Starting…	กำลังเริ่มต้น…
+Starting… it opens in its own window.	กำลังเริ่มต้น… โปรแกรมจะเปิดขึ้นในหน้าต่างแยกของตัวเอง
+Still working. Bigger jobs can take a few minutes.	กำลังทำงานอยู่ งานขนาดใหญ่อาจใช้เวลาสักสองสามนาที
+Stop	หยุด
+Stop a pinned build	หยุด Build ที่ปักหมุดไว้
+Stop a rebuild	หยุดการสร้างโปรเจกต์
+Stop a stand-in backend	หยุด Backend จำลอง
+Stop generated assets	ปิดการสร้าง Asset ด้วย AI
+Stop listing {folder}	หยุดแสดงโปรเจกต์จาก {folder}
+Stopped here	หยุดทำงานที่จุดนี้
+Stops the current step and sends your notes straight away.	หยุดขั้นตอนปัจจุบันทันทีแล้วส่งข้อความใหม่ของคุณเข้าไปแทน
+Strings	ข้อความในไฟล์
+Studio	Studio
+Studio (dark)	Studio (โหมดมืด)
+Studio Light	Studio Light (โหมดสว่าง)
+Study	ศึกษาโครงสร้าง
+Study apps by running them	ศึกษาแอปโดยการลองเปิดรันจริง
+Studying	กำลังศึกษาโครงสร้าง
+Studying software to understand it.	ศึกษาการทำงานของซอฟต์แวร์เพื่อทำความเข้าใจ
+Summarise what changed	สรุปสิ่งที่เปลี่ยนแปลง
+Swift types	ชนิดข้อมูล Swift
+Switch Beginner / Experienced	สลับโหมด Simple (ผู้เริ่มต้น) / Advanced (ขั้นสูง)
+Switch Clean room / Deep	สลับโหมด Clean room / Deep
+Switch light / dark theme	สลับธีมสว่าง / มืด
+Switch target	สลับไฟล์เป้าหมาย
+System	ตามระบบปฏิบัติการ
+System services	บริการของระบบ
+Take a texture out of an Unreal game	ดึงไฟล์ Texture ออกจากเกม Unreal
+Take an asset out of a Unity game	ดึงไฟล์ Asset ออกจากเกม Unity
+Take back a note	ดึงข้อความที่ส่งคิวไว้กลับมาแก้ไข
+Take back: puts it in the box again	ดึงกลับ: นำข้อความกลับมาใส่ในช่องพิมพ์อีกครั้ง
+Take files out of an Unreal pak	แตกไฟล์ออกจาก Unreal Pak
+Take out packed files	ดึงไฟล์ที่ถูกบรรจุไว้ออกมา
+Target	เป้าหมาย
+Targets	เป้าหมาย
+That folder already has {names}, where Craft Anything keeps its own files. Pick another folder, or move those out first.	ในโฟลเดอร์นั้นมี {names} อยู่แล้ว ซึ่งเป็นชื่อที่ Craft Anything ใช้เก็บข้อมูลระบบ กรุณาเลือกโฟลเดอร์อื่น หรือย้ายไฟล์เหล่านั้นออกก่อน
+That folder is already a project, so it's open now.	โฟลเดอร์นั้นเป็นโปรเจกต์อยู่แล้ว ระบบจึงเปิดให้ทันที
+The Rust toolchain (rustup.rs).	ชุดเครื่องมือคอมไพเลอร์ภาษา Rust (rustup.rs)
+The builder answers its own questions and says what it chose ("I decided: …"), so you can change it.	Builder จะตัดสินใจเลือกคำตอบเองและแจ้งให้คุณทราบว่าเลือกอะไร ("ฉันตัดสินใจเลือก: …") เพื่อให้คุณสั่งเปลี่ยนได้ภายหลังหากต้องการ
+The builder makes the game's 3D models and textures from descriptions of original designs, paid from your fal.ai account. Models are low-poly so the game runs fast. A textured model costs {model} and a picture {picture}. Each project has a {budget} budget, and you're asked before it goes over. The key is kept in your system keychain.	Builder จะสร้างโมเดล 3D และ Texture ของเกมจากคำอธิบายโดยหักค่าใช้จ่ายจากบัญชี fal.ai ของคุณ (โมเดลเป็นแบบ Low-poly เพื่อให้เกมรันได้ลื่นไหล) โมเดลพร้อม Texture มีค่าใช้จ่าย {model} และรูปภาพ {picture} แต่ละโปรเจกต์มีงบเริ่มต้น {budget} และจะถามคุณก่อนเสมอหากต้องใช้เกินงบ โดยคีย์จะถูกเก็บไว้ใน Keychain ของระบบ
+The builder reads them (code, notes, pictures) and builds the app in a new app folder beside them. Your files stay as they are.	Builder จะอ่านไฟล์เหล่านั้น (โค้ด โน้ต รูปภาพ) เพื่อใช้เป็นข้อมูลอ้างอิง แล้วสร้างแอปไว้ในโฟลเดอร์ app/ แยกต่างหาก โดยไฟล์เดิมของคุณจะไม่ถูกแก้ไข
+The builder will decide its questions and tell you what it chose.	Builder จะตัดสินใจเลือกคำตอบเองและแจ้งให้คุณทราบว่าเลือกอะไร
+The builder works on these files directly and keeps what works. Craft Anything adds a few records of its own beside them.	Builder จะแก้ไขไฟล์เหล่านั้นโดยตรงและรักษาส่วนที่ทำงานได้ดีไว้ โดย Craft Anything จะสร้างไฟล์บันทึกของระบบไว้ข้างเคียงเล็กน้อย
+The builder's questions	คำถามจาก Builder
+The builder's questions come to you as cards, and it waits for your answer.	คำถามจาก Builder จะแสดงเป็นการ์ดให้คุณเลือกตอบ และจะรอจนกว่าคุณจะตอบ
+The builder's questions will come to you.	คำถามจาก Builder จะส่งมาให้คุณเป็นผู้เลือกตอบ
+The built-in engines still show you everything they find.	เอนจินวิเคราะห์ในตัวจะยังคงแสดงข้อมูลทุกอย่างที่ตรวจพบให้คุณเห็นตามปกติ
+The clipboard can't be read:	ไม่สามารถอ่านข้อมูลจากคลิปบอร์ดได้:
+The code	โค้ด
+The code format Android apps use.	รูปแบบ Bytecode ที่แอป Android ใช้ทำงาน
+The coding agent's estimate at API prices, not your bill. A subscription isn't charged this.	ค่าประมาณการตามราคา API จาก Coding Agent ไม่ใช่ยอดเรียกเก็บเงินจริง (หากคุณใช้แพ็กเกจรายเดือนจะไม่ถูกคิดค่าใช้จ่ายส่วนนี้เพิ่ม)
+The download keeps going in the background.	การดาวน์โหลดกำลังทำงานต่อในพื้นหลัง
+The first instruction a program runs when it starts.	คำสั่งแรกสุดที่โปรแกรมเริ่มต้นทำงานเมื่อถูกเปิดรัน
+The full toolset, evidence and logs.	ชุดเครื่องมือวิเคราะห์ทั้งหมด รายการหลักฐาน และล็อกการทำงาน
+The installer is open. Follow its steps, then come back here.	หน้าต่างติดตั้งเปิดขึ้นแล้ว กรุณาทำตามขั้นตอนให้เสร็จแล้วกลับมาที่หน้านี้
+The lowest-level human-readable form of machine code: one small instruction per line.	รูปแบบโค้ดระดับต่ำที่สุดที่มนุษย์อ่านเข้าใจได้ โดยแสดงคำสั่งของซีพียูทีละบรรทัด
+The names were removed from the program before it was shipped, so we have to work them out.	ชื่อฟังก์ชันและตัวแปรถูกตัดออกก่อนเผยแพร่โปรแกรม (Stripped) เราจึงต้องวิเคราะห์การทำงานจากโค้ดโดยตรง
+The packed contents of an Electron app (a website inside a desktop app)	ไฟล์บรรจุข้อมูลภายในของแอป Electron (ไฟล์ .asar ที่เก็บเว็บแอปไว้ข้างใน)
+The pasted picture wasn't attached: another screen was opened meanwhile.	ไม่ได้แนบรูปภาพที่วาง เนื่องจากมีการสลับไปหน้าจออื่นระหว่างดำเนินการ
+The picture on the clipboard is too large.	รูปภาพในคลิปบอร์ดมีขนาดใหญ่เกินไป
+The program's machine code written out as one tiny instruction per line.	การแปลง Machine Code ของโปรแกรมออกมาเป็นคำสั่ง Assembly ทีละบรรทัด
+The project's name and round	ชื่อโปรเจกต์และรอบการทำงาน
+The raw result	ผลลัพธ์ดิบ
+The smallest unit of data in a file: a number from 0 to 255.	หน่วยข้อมูลที่เล็กที่สุดในไฟล์ มีค่าตั้งแต่ 0 ถึง 255
+The smallest units of data in a file: numbers from 0 to 255.	หน่วยข้อมูลที่เล็กที่สุดในไฟล์ มีค่าตั้งแต่ 0 ถึง 255
+The {name} view isn't available yet in this build.	มุมมอง {name} ยังไม่พร้อมใช้งานในเวอร์ชันนี้
+The {} view isn't available yet in this build.	มุมมอง {} ยังไม่พร้อมใช้งานในเวอร์ชันนี้
+Theme	ธีมสี
+There's no /{name} command. You can use {commands}.	ไม่มีคำสั่ง /{name} คำสั่งที่ใช้ได้คือ {commands}
+There's no AI brain set up yet, so here's what the built-in engines found:	ยังไม่ได้ตั้งค่า AI นี่คือข้อมูลที่เอนจินวิเคราะห์ในตัวตรวจพบ:
+There's no picture on the clipboard to paste.	ไม่มีรูปภาพในคลิปบอร์ดให้วาง
+They're my app: edit them in place	เป็นไฟล์แอปของฉันเอง: ให้แก้ไขในไฟล์เหล่านั้นโดยตรง
+Things a program borrows from the operating system or libraries, like "open a file" or "draw a window".	ฟังก์ชันหรือบริการที่โปรแกรมดึงมาจากระบบปฏิบัติการหรือไลบรารีภายนอก เช่น "เปิดไฟล์" หรือ "วาดหน้าต่าง"
+Things a program or library offers for other programs to use.	ฟังก์ชันหรือบริการที่โปรแกรมหรือไลบรารีเปิดให้โปรแกรมอื่นเรียกใช้งานได้
+Things we couldn't establish yet are listed here, with what would settle them.	สิ่งที่ยังไม่สามารถสรุปยืนยันได้จะแสดงอยู่ที่นี่ พร้อมระบุวิธีตรวจสอบเพิ่มเติมที่จะช่วยหาคำตอบได้
+This answer won't be there after a restart:	คำตอบนี้จะไม่ถูกเก็บไว้หลังปิดโปรแกรม:
+This build stopped part-way	การ Build นี้หยุดลงกลางคัน
+This can't be undone.	การดำเนินการนี้ไม่สามารถเรียกคืนได้
+This folder already has files	โฟลเดอร์นี้มีไฟล์อยู่แล้ว
+This is a big one. You can leave this open and come back later.	งานนี้มีขนาดใหญ่ คุณสามารถเปิดหน้าต่างนี้ทิ้งไว้แล้วค่อยกลับมาดูภายหลังได้
+This is outside what the builder may do on its own. Nothing happens until you say so.	การกระทำนี้อยู่นอกเหนือสิทธิ์ที่ Builder ทำเองได้โดยอัตโนมัติ ระบบจะรอจนกว่าคุณจะอนุญาต
+This keeps going in the background, and each download is checked against its publisher's checksum before it's used.	การดาวน์โหลดจะทำงานต่อในพื้นหลัง และทุกไฟล์จะถูกตรวจสอบ Checksum ของผู้พัฒนาก่อนนำมาใช้งานเสมอ
+This project is waiting its turn. Send your message once it starts.	โปรเจกต์นี้กำลังรอคิวทำงาน คุณสามารถส่งข้อความได้เมื่อโปรเจกต์เริ่มทำงานแล้ว
+This runs code from the target or changes a device. Clicking Run is your OK.	เครื่องมือนี้มีการรันโค้ดของเป้าหมายหรือเปลี่ยนแปลงข้อมูลในอุปกรณ์ การคลิกปุ่ม "รัน" ถือเป็นการยืนยันอนุญาตของคุณ
+This runs code from the target or changes a device. Nothing runs until you say so.	เครื่องมือนี้มีการรันโค้ดของเป้าหมายหรือเปลี่ยนแปลงข้อมูลในอุปกรณ์ ระบบจะไม่รันจนกว่าคุณจะกดอนุญาต
+This tool takes no settings.	เครื่องมือนี้ไม่มีพารามิเตอร์ที่ต้องตั้งค่าเพิ่มเติม
+This updates by itself when it's done.	หน้านี้จะอัปเดตผลลัพธ์ให้อัตโนมัติเมื่อทำงานเสร็จ
+This view arrives with the next engines. The Hex and Result views work today.	มุมมองนี้จะพร้อมใช้งานเมื่อติดตั้งเอนจินเสริม ในตอนนี้คุณสามารถดูมุมมอง Hex และ Result ได้ทันที
+Those aren't pictures we can use (PNG, JPEG, WebP or GIF, up to 20 MB).	ไฟล์ดังกล่าวไม่ใช่รูปภาพที่รองรับ (รองรับ PNG, JPEG, WebP หรือ GIF ขนาดไม่เกิน 20 MB)
+Time spent	เวลาที่ใช้
+Tip: press Ctrl/⌘ K to run any tool.	เคล็ดลับ: กด Ctrl/⌘ K เพื่อค้นหาและรันเครื่องมือใดก็ได้ทันที
+Tokens	Tokens
+Tools may now run code from what you open without asking. Turn this back on unless you're sure.	ขณะนี้เครื่องมือต่างๆ สามารถรันโค้ดจากไฟล์ที่คุณเปิดได้โดยไม่ถามก่อน แนะนำให้เปิดการตั้งค่านี้ไว้เสมอเพื่อความปลอดภัย
+Tools that run code from a target or change a phone always ask first, unless you allowed them for a project.	เครื่องมือที่มีการรันโค้ดจากไฟล์เป้าหมายหรือแก้ไขข้อมูลในโทรศัพท์จะถามขออนุญาตก่อนเสมอ ยกเว้นคุณได้กดอนุญาตไว้สำหรับโปรเจกต์นั้นแล้ว
+Trace a UI action	ติดตามการทำงานเมื่อกดปุ่มหรือใช้งาน UI
+Trace a feature	ติดตามการทำงานของฟีเจอร์
+Try again	ลองอีกครั้ง
+Try asking	ลองถามคำถามเหล่านี้
+Try it out, then ask below for any changes.	ลองเปิดทดสอบดูได้เลย หากต้องการปรับแก้ส่วนไหนสามารถพิมพ์บอกด้านล่างได้ทันที
+Turn a program's machine code back into something that reads like source code. It's a reconstruction, not the original.	การแปลง Machine Code ของโปรแกรมกลับมาเป็นโค้ดที่อ่านเข้าใจง่ายคล้าย Source Code (Decompile) ซึ่งเป็นการจำลองโครงสร้างขึ้นใหม่ ไม่ใช่ไฟล์ต้นฉบับเดิม
+Turn off	ปิดใช้งาน
+Turn off an AI	ปิดใช้งาน AI
+Turn on	เปิดใช้งาน
+Turn on Deep mode	เปิดโหมด Deep
+Turn on an AI	เปิดใช้งาน AI
+Turning a plugin on or off takes effect from the next start.	การเปิดหรือปิดปลั๊กอินจะมีผลในการเปิดโปรแกรมครั้งถัดไป
+Type a command or tool…	พิมพ์ชื่อคำสั่งหรือเครื่องมือ…
+Type the website's address:	กรอก URL ของเว็บไซต์:
+Type your question after /btw.	พิมพ์คำถามของคุณต่อท้าย /btw ได้เลย
+Unity assets	Unity Assets
+Unity bundle	Unity Bundle
+Unity's own installer. It only opens if Unity's signature checks out.	ตัวติดตั้งทางการของ Unity โดยจะเปิดรันเฉพาะเมื่อตรวจผ่านลายเซ็นดิจิทัลของ Unity เท่านั้น
+Unknown	ยังไม่ทราบแน่ชัด
+Unknown: we couldn't establish this yet.	ยังไม่ทราบแน่ชัด: ยังไม่มีข้อมูลเพียงพอที่จะสรุปยืนยันในตอนนี้
+Unknowns	สิ่งที่ยังไม่ทราบแน่ชัด
+Unload a Frida script	ยกเลิกการโหลดสคริปต์ Frida
+Unreal IoStore	Unreal IoStore
+Unreal builds games with Apple's Xcode, free in the App Store.	Unreal ใช้ Xcode ของ Apple ในการคอมไพล์เกม สามารถดาวน์โหลดได้ฟรีใน App Store
+Unreal is here, but it also needs Visual Studio's C++ tools.	พบ Unreal Engine แล้ว แต่ยังต้องติดตั้งชุดเครื่องมือ C++ ของ Visual Studio เพิ่มเติม
+Unreal pak	Unreal Pak
+Update a finding	อัปเดตข้อค้นพบ
+Update a hypothesis	อัปเดตสมมติฐาน
+Update an open question	อัปเดตคำถามที่รอตรวจสอบ
+Update the checklist	อัปเดตรายการตรวจสอบ
+Update the plan	อัปเดตแผนการทำงาน
+Use	ใช้งาน
+Use an API key…	ใช้ API Key…
+Use as a goal	ใช้เป็นเป้าหมาย
+Use the projects folder	ใช้โฟลเดอร์โปรเจกต์หลัก
+Use this	ใช้รายการนี้
+Use {name}	ใช้ {name}
+Value flow	การไหลของค่าข้อมูล
+About	เกี่ยวกับ
+Version	เวอร์ชัน
+Waiting	กำลังรอคิว
+Waiting for another build to finish: this one starts next.	กำลังรอให้อีก Build ทำงานเสร็จ โดยโปรเจกต์นี้จะเริ่มเป็นคิวถัดไปทันที
+Waiting for other builds to finish: {n} in line.	กำลังรอให้ Build อื่นทำงานเสร็จ (มี {n} คิวก่อนหน้า)
+Waiting: the builder reads it at its next step. Up arrow to edit.	ส่งเข้าคิวแล้ว: Builder จะอ่านข้อความนี้ในขั้นตอนถัดไป (กดปุ่มลูกศรขึ้นเพื่อแก้ไข)
+Waiting: the builder reads these at its next step. Up arrow to edit the last.	ส่งเข้าคิวแล้ว: Builder จะอ่านข้อความเหล่านี้ในขั้นตอนถัดไป (กดปุ่มลูกศรขึ้นเพื่อแก้ไขข้อความล่าสุด)
+Want answers in plain words?	ต้องการคำอธิบายด้วยภาษาที่เข้าใจง่ายใช่ไหม?
+Watch a Mac app's calls	ดักดูการเรียกฟังก์ชันของแอป Mac
+Watch a page over time	สังเกตการเปลี่ยนแปลงของหน้าเว็บตามเวลา
+We didn't find an AI on this computer yet	ยังไม่พบ AI ที่ตั้งค่าไว้ในเครื่องนี้
+We list the web addresses and messages we can see inside it. Watching it live needs your OK first.	ระบบจะแสดงรายการ URL และข้อความที่ตรวจพบภายในไฟล์ ส่วนการรันเพื่อดูทราฟฟิกสดจะต้องได้รับอนุญาตจากคุณก่อนเสมอ
+We only read it; nothing runs. Every answer shows how sure we are.	เราเพียงแค่อ่านข้อมูลจากไฟล์โดยไม่มีการสั่งรันโปรแกรม และทุกคำตอบจะแสดงระดับความเชื่อมั่นอย่างชัดเจน
+WebAssembly module	โมดูล WebAssembly
+WebAssembly: fast compiled code that runs inside web browsers.	WebAssembly (WASM): โค้ดที่คอมไพล์มาให้ทำงานด้วยความเร็วสูงภายในเว็บเบราว์เซอร์
+Website address	ที่อยู่เว็บไซต์
+Website pages	จำนวนหน้าของเว็บไซต์
+Websites	เว็บไซต์
+Welcome	ยินดีต้อนรับ
+What a new game may spend on generated pictures and 3D models before you're asked. Each project keeps its own.	งบประมาณเริ่มต้นสำหรับสร้างรูปภาพและโมเดล 3D ในโปรเจกต์เกมใหม่ก่อนที่ระบบจะถามขออนุญาตเพิ่ม (แยกตามแต่ละโปรเจกต์)
+What a program exports	ฟังก์ชันหรือข้อมูลที่โปรแกรมส่งออกให้ภายนอกใช้
+What a program imports	ฟังก์ชันหรือไลบรารีที่โปรแกรมดึงเข้ามาใช้
+What are its main parts?	ส่วนประกอบหลักของโปรแกรมนี้มีอะไรบ้าง?
+What brings you here?	วันนี้คุณต้องการทำอะไรเป็นหลัก?
+What can Craft Anything do?	Craft Anything ทำอะไรได้บ้าง?
+What data was sent?	มีการส่งข้อมูลอะไรออกไปบ้าง?
+What do you want to look inside?	คุณต้องการสำรวจภายในไฟล์หรือแอปใด?
+What do you want to make?	คุณต้องการสร้างอะไร?
+What do you want to recreate?	คุณต้องการนำสิ่งใดมาสร้างใหม่?
+What does it need from the page?	โมดูลนี้ต้องใช้อะไรจากหน้าเว็บบ้าง?
+What does it send over the internet?	โปรแกรมนี้ส่งข้อมูลอะไรออกสู่อินเทอร์เน็ตบ้าง?
+What does this app do?	แอปนี้ทำหน้าที่อะไร?
+What does this app store?	แอปนี้เก็บข้อมูลอะไรไว้บ้าง?
+What does this contract do?	Smart Contract นี้ทำหน้าที่อะไร?
+What does this module do?	โมดูลนี้ทำหน้าที่อะไร?
+What does this program do?	โปรแกรมนี้ทำหน้าที่อะไร?
+What does {what} do?	{what} ทำหน้าที่อะไร?
+What happened in this build	สิ่งที่เกิดขึ้นในการ Build นี้
+What is it	ประเภทของไฟล์
+What is this?	สิ่งนี้คืออะไร?
+What it calls	ฟังก์ชันอื่นที่ถูกเรียกใช้
+What kind of file is this?	ไฟล์นี้คือไฟล์ประเภทใด?
+What permissions does it ask for?	แอปนี้ขอสิทธิ์ (Permissions) อะไรบ้าง?
+What pictures and textures are made with.	โมเดลที่ใช้สำหรับสร้างรูปภาพและ Texture
+What settings are in here?	มีการตั้งค่าอะไรเก็บอยู่ในไฟล์นี้บ้าง?
+What tables are in here?	มีตารางข้อมูล (Tables) อะไรอยู่ในฐานข้อมูลนี้บ้าง?
+What we couldn't check	สิ่งที่ยังไม่สามารถตรวจสอบได้
+What would you like to find out?	คุณต้องการค้นหาคำตอบเรื่องใด?
+What would you like to know about {name}?	คุณอยากรู้อะไรเกี่ยวกับ {name}?
+What's at this address	ข้อมูล ณ Address นี้
+What's in this folder?	ในโฟลเดอร์นี้มีอะไรอยู่บ้าง?
+What's inside this archive?	ภายในไฟล์ Archive นี้มีอะไรอยู่บ้าง?
+Whatever Settings → AI builds with.	ใช้ตัวสร้างตามที่ตั้งค่าไว้ใน ตั้งค่า → AI
+When a folder you pick has files	เมื่อโฟลเดอร์ที่คุณเลือกมีไฟล์อยู่แล้ว
+When the builder needs a choice made: show it to you and wait, or let it decide and say what it chose. Each project can choose for itself under its prompt box.	เมื่อ Builder ต้องตัดสินใจเลือกแนวทาง: จะให้แสดงการ์ดคำถามเพื่อรอคุณตอบ หรือให้ตัดสินใจเองแล้วแจ้งให้ทราบ (สามารถปรับแยกเฉพาะแต่ละโปรเจกต์ได้ที่ใต้ช่องพิมพ์ข้อความ)
+When you rebuild an app or game, start it once to picture its window and compare the rebuild with it. It runs that program.	เมื่อสร้างแอปหรือเกมใหม่ ให้ทดลองเปิดโปรแกรมต้นฉบับหนึ่งครั้งเพื่อจับภาพหน้าต่างมาเปรียบเทียบความเหมือน (ขั้นตอนนี้จะมีการสั่งรันโปรแกรมต้นฉบับ)
+Where am I	ตำแหน่งปัจจุบันในไฟล์
+Where is Ghidra installed?	ติดตั้ง Ghidra ไว้ที่โฟลเดอร์ใด?
+Where is the program?	ไฟล์โปรแกรมอยู่ที่ไหน?
+Where should new projects go?	ต้องการเก็บโปรเจกต์ใหม่ไว้ที่โฟลเดอร์ใด?
+Where we found it	ตำแหน่งที่ตรวจพบหลักฐาน
+Whether they're the app to edit in place, or material the app starts from beside them.	เลือกว่าไฟล์เหล่านั้นคือตัวแอปที่ต้องการให้แก้ไขโดยตรง หรือเป็นข้อมูลอ้างอิงสำหรับสร้างแอปใหม่ไว้ข้างเคียง
+Which AI answers your questions	AI ที่ทำหน้าที่ตอบคำถามของคุณ
+Which file is the main program?	ไฟล์ไหนคือไฟล์โปรแกรมหลัก?
+Which files does it read or write?	โปรแกรมนี้มีการอ่านหรือเขียนไฟล์ใดบ้าง?
+Which function is this in	อยู่ในฟังก์ชันใด
+Which servers does it talk to?	แอปนี้ติดต่อกับเซิร์ฟเวอร์ใดบ้าง?
+Which servers were contacted?	มีการติดต่อไปยังเซิร์ฟเวอร์ใดบ้าง?
+Which websites does it load?	แอปนี้โหลดหน้าเว็บไซต์ใดบ้าง?
+Who builds what you make	ตัวที่ทำหน้าที่สร้างโปรเจกต์ของคุณ
+Who calls it	ฟังก์ชันที่เรียกใช้จุดนี้
+Who can move funds?	ใครมีสิทธิ์สั่งโอนย้ายสินทรัพย์ในสัญญานี้ได้บ้าง?
+Who signed this Windows program	ผู้ลงลายเซ็นดิจิทัลของโปรแกรม Windows นี้
+Who uses this Android class?	ส่วนใดเรียกใช้คลาส Android นี้บ้าง?
+Who uses this Java class?	ส่วนใดเรียกใช้คลาส Java นี้บ้าง?
+Why we ask	ทำไมเราถึงถามสิ่งนี้
+Window / focus info	ข้อมูลหน้าต่างและการโฟกัส
+Windows resources	Resources ของโปรแกรม Windows
+Wireshark tools check	ตรวจสอบเครื่องมือ Wireshark
+Without it, Deep mode uses Craft Anything's own decompiler, which is rougher.	หากไม่มี Ghidra โหมด Deep จะใช้ Decompiler ในตัวของ Craft Anything แทน (ซึ่งให้ผลลัพธ์คร่าวกว่า)
+Work out a copy's size	คำนวณขนาดของสำเนาโปรเจกต์
+Work out what an installed app is built on	ตรวจสอบว่าแอปที่ติดตั้งไว้พัฒนาด้วยเทคโนโลยีใด
+Workbench	Workbench
+Worked it out	คำนวณสรุปได้
+Worked it out: computed step by step from things we saw.	คำนวณสรุปได้: วิเคราะห์และคำนวณต่อยอดอย่างเป็นขั้นตอนจากข้อมูลที่ตรวจพบจริง
+Worked through {n} steps	ดำเนินการผ่าน {n} ขั้นตอน
+Working on it	กำลังดำเนินการ
+Working on your answer	กำลังวิเคราะห์คำตอบให้คุณ
+Working out how much space a copy takes…	กำลังคำนวณพื้นที่ที่ต้องใช้สำหรับทำสำเนา…
+Working…	กำลังทำงาน…
+Working… ({n} steps so far)	กำลังทำงาน… (ดำเนินการแล้ว {n} ขั้นตอน)
+Write a project file	เขียนไฟล์ในโปรเจกต์
+Write a readable report	เขียนรายงานสรุปที่อ่านเข้าใจง่าย
+Write comment	เขียนคอมเมนต์
+Write inline comment	เขียนคอมเมนต์ในบรรทัด
+Write pseudo-C to a folder	ส่งออกโค้ด Pseudo-C ลงโฟลเดอร์
+Write the brief	เขียนข้อมูลสรุปโจทย์
+Write the handoff	เขียนบันทึกส่งต่องาน
+Wrote {what} to {}	บันทึก {what} ไปยัง {} แล้ว
+You answered: {a}	คุณตอบว่า: {a}
+You chose:	คุณเลือก:
+You're all set	ตั้งค่าเสร็จเรียบร้อยแล้ว
+Your app is ready	แอปของคุณพร้อมใช้งานแล้ว
+Your brains	รายการ AI ของคุณ
+Your fal.ai key	คีย์ fal.ai ของคุณ
+Your game is ready	เกมของคุณพร้อมใช้งานแล้ว
+Your message wasn't sent: another project was opened while its pictures were copied.	ข้อความของคุณไม่ได้ถูกส่ง เนื่องจากมีการสลับไปเปิดโปรเจกต์อื่นระหว่างกำลังคัดลอกรูปภาพ
+Your own tool installs (optional)	พาธเครื่องมือที่คุณติดตั้งไว้เอง (ไม่บังคับ)
+Your project starts as soon as it's done.	โปรเจกต์ของคุณจะเริ่มต้นทันทีที่ขั้นตอนนี้เสร็จสิ้น
+Your version	เวอร์ชันของคุณ
+Your website is ready	เว็บไซต์ของคุณพร้อมใช้งานแล้ว
+a new folder in {dir}	โฟลเดอร์ใหม่ใน {dir}
+a picture	รูปภาพ
+about ${n}	ประมาณ ${n}
+address, e.g. http://192.168.1.20:11434/v1	URL เซิร์ฟเวอร์ เช่น http://192.168.1.20:11434/v1
+and {n} more	และอีก {n} รายการ
+arguments (optional)	อาร์กิวเมนต์ (ไม่บังคับ)
+call graph	Call graph
+clean room	Clean room
+command, https:// address or .wasm file	คำสั่งรัน, ที่อยู่ https:// หรือไฟล์ .wasm
+deep mode	Deep mode
+entry point	จุดเริ่มต้นโปรแกรม
+files	ไฟล์
+findings	ข้อค้นพบ
+first run	การตั้งค่าครั้งแรก
+found on this computer; set up when you start	ตรวจพบในเครื่องนี้ จะตั้งค่าให้เมื่อคุณกดเริ่ม
+from the builder's own memory of the build	จากความจำของ Builder ที่สร้างโปรเจกต์นี้
+from the project's files	จากการอ่านไฟล์ในโปรเจกต์
+id, e.g. docs	รหัส เช่น docs
+is required	จำเป็นต้องระบุ
+isn't available yet	ยังไม่พร้อมใช้งาน
+job result	ผลลัพธ์ของงาน
+job {title} panicked: {what}	งาน {title} เกิดข้อผิดพลาดร้ายแรง: {what}
+just now	เมื่อสักครู่นี้
+managed	จัดการโดยระบบ
+model (optional)	ชื่อโมเดล (ไม่บังคับ)
+must be a number	ต้องเป็นตัวเลข
+must be a whole number	ต้องเป็นจำนวนเต็ม
+name, e.g. Studio box	ชื่อเรียก เช่น Studio box
+number	ตัวเลข
+objdump output	ผลลัพธ์จาก objdump
+or start with /btw to just ask	หรือขึ้นต้นด้วย /btw เพื่อถามคำถามโดยไม่สั่งแก้โค้ด
+pinned builds couldn't be read: {}	ไม่สามารถอ่านรายการ Build ที่ปักหมุดไว้ได้: {}
+say how to use the files there	เลือกว่าจะให้ใช้ไฟล์ในโฟลเดอร์นั้นอย่างไร
+scene	Scene
+scenes	Scenes
+source map	Source map
+start page	หน้าแรก
+the app is built beside your files, starting from them	สร้างแอปไว้ในโฟลเดอร์ข้างเคียงโดยใช้ไฟล์ของคุณเป็นต้นแบบตั้งต้น
+the built-in engines	เอนจินวิเคราะห์ในตัว
+the prompt box changed height	ความสูงของช่องพิมพ์ข้อความเปลี่ยนไป
+title bar	แถบหัวหน้าต่าง
+under $0.01	ต่ำกว่า $0.01
+yesterday	เมื่อวานนี้
+your files there are the app, edited in place	ไฟล์ของคุณในโฟลเดอร์นั้นคือตัวแอป แก้ไขในไฟล์เดิมโดยตรง
+{:.1} GB	{:.1} GB
+{:.1}M	{:.1}M
+{backend}: {input_tokens} in / {output_tokens} out{cost}	{backend}: {input_tokens} เข้า / {output_tokens} ออก{cost}
+{cost} (estimate)	{cost} (ประมาณการ)
+{c} · {size}	{c} · {size}
+{done} of {all} done	เสร็จแล้ว {done} จาก {all}
+{gb} GB for bigger ones	{gb} GB สำหรับโปรแกรมขนาดใหญ่
+{gb} GB for programs up to {size}	{gb} GB สำหรับโปรแกรมขนาดไม่เกิน {size}
+{gb} GB up to {size}	{gb} GB (ขนาดไฟล์ไม่เกิน {size})
+{held} of {n} requirements met	ผ่านเกณฑ์แล้ว {held} จาก {n} ข้อ
+{id} · {summary}	{id} · {summary}
+{in} in, {out} out.	{in} เข้า, {out} ออก
+{k}: {s}	{k}: {s}
+{lbl}  {}	{lbl}  {}
+{line}, and {n} more	{line} และอีก {n} รายการ
+{mb} MB	{mb} MB
+{name} builds what you make.	ใช้ {name} เป็นตัวสร้างโปรเจกต์ของคุณ
+{name} builds what you make; answers come from {brain}.	ใช้ {name} สร้างโปรเจกต์ของคุณ และใช้ {brain} ตอบคำถาม
+{name} can't be attached: a message takes pictures up to 20 MB.	ไม่สามารถแนบ {name} ได้: รองรับรูปภาพขนาดไม่เกิน 20 MB ต่อข้อความ
+{name} can't be attached: it isn't a PNG, JPEG, GIF or WebP picture.	ไม่สามารถแนบ {name} ได้: ไม่ใช่ไฟล์รูปภาพ PNG, JPEG, GIF หรือ WebP
+{name} can't be kept to only reading, so it isn't asked questions. Ask with Claude Code, or with an AI that has an API key.	{name} จำกัดให้อ่านอย่างเดียวไม่ได้ จึงไม่ถูกถามคำถาม ถามด้วย Claude Code หรือ AI ที่มีคีย์ API แทน
+{name} is ready	{name} พร้อมใช้งานแล้ว
+{name} is ready.	{name} พร้อมใช้งานแล้ว
+{name} isn't available yet in this build.	{name} ยังไม่พร้อมใช้งานในเวอร์ชันนี้
+{name} isn't on this computer yet.	ยังไม่มี {name} ในเครื่องนี้
+{name} key	คีย์ {name}
+{n} actions done so far	ดำเนินการไปแล้ว {n} ขั้นตอน
+{n} days ago	{n} วันที่แล้ว
+{n} h ago	{n} ชม. ที่แล้ว
+{n} item(s)	{n} รายการ
+{n} job(s) running	กำลังทำงานอยู่ {n} งาน
+{n} min ago	{n} นาทีที่แล้ว
+{n} picture(s) to match.	รูปภาพอ้างอิง {n} รูป
+{n} step(s) didn't work and were retried or skipped.	มี {n} ขั้นตอนที่ไม่สำเร็จและถูกลองใหม่หรือข้ามไป
+{n} tokens	{n} Tokens
+{n} · ${spent:.2} of ${budget:.2}	{n} · ใช้ไป ${spent:.2} จากงบ ${budget:.2}
+{n} · ${spent} of ${budget}	{n} · ใช้ไป ${spent} จากงบ ${budget}
+{scenes} {}	{scenes} {}
+{text}, {}	{text}, {}
+{title} hit a bug and stopped safely. ({what})	{title} พบข้อผิดพลาดและหยุดทำงานอย่างปลอดภัยแล้ว ({what})
+{title} {id}	{title} {id}
+{title} · {:.0}%	{title} · {:.0}%
+{tool} finished	{tool} ทำงานเสร็จแล้ว
+{tool}: {}	{tool}: {}
+{what} panicked: {msg}	{what} เกิดข้อผิดพลาดร้ายแรง: {msg}
+{} GB	{} GB
+{} isn't available yet in this build.	{} ยังไม่พร้อมใช้งานในเวอร์ชันนี้
+{} item(s)	{} รายการ
+{} key	คีย์ {}
+{} report.md	รายงาน {}.md
+{} {name}	{} {name}
+{} {said}	{} {said}
+{} {then}	{} {then}
+{} {v}	{} {v}
+{} {why}	{} {why}
+{} {} · {}{cost}	{} {} · {}{cost}
+{} · {mode}	{} · {mode}
+{}: {e}	{}: {e}
+{}: {some}{more}.	{}: {some}{more}
+{}: {state}	{}: {state}
+{}h {:02}m	{} ชม. {:02} นาที
+{}m {:02}s	{} นาที {:02} วินาที
+… {n} more	… และอีก {n} รายการ
+… {n} older	… และรายการก่อนหน้าอีก {n} รายการ
+… {} more	… และอีก {} รายการ
+… {} older	… และรายการก่อนหน้าอีก {} รายการ
+← Back	← ย้อนกลับ
+↑↓ to move · Enter to run · Esc to close	↑↓ เลื่อนเลือก · Enter เรียกใช้งาน · Esc ปิด
+Providers	ผู้ให้บริการ
+Nothing of this kind was found.	ไม่พบรายการประเภทนี้ในเครื่อง
+Another model	เลือกโมเดลอื่น
+Fold a project's plan	พับเก็บแผนการทำงานของโปรเจกต์
+Fold the plan	พับเก็บแผนการทำงาน
+The Claude desktop app is installed, but building needs Claude Code, its separate command-line tool. Install Claude Code, sign in to it once in a terminal, then look again.	ตรวจพบแอป Claude Desktop ในเครื่อง แต่การสร้างโปรเจกต์ต้องใช้ Claude Code ซึ่งเป็นเครื่องมือ Command Line แยกต่างหาก กรุณาติดตั้ง Claude Code ลงชื่อเข้าใช้ผ่าน Terminal หนึ่งครั้ง แล้วกดค้นหาใหม่
+Unreal is here, but its bundled Clang C++ toolchain wasn't found.	พบ Unreal Engine แล้ว แต่ไม่พบชุดเครื่องมือ Clang C++ ที่มาพร้อมกับเอนจิน
+Add Unreal's Linux C++ toolchain	ติดตั้งชุดเครื่องมือ Linux C++ ของ Unreal
+Run Engine/Build/BatchFiles/Linux/SetupToolchain.sh in the engine folder to install its bundled Clang toolchain. If you built Unreal from source, Setup.sh downloads the native toolchain instead. A system Clang may not match the engine's version.	รันสคริปต์ Engine/Build/BatchFiles/Linux/SetupToolchain.sh ในโฟลเดอร์เอนจินเพื่อติดตั้ง Clang Toolchain ที่มาคู่กัน (หากคุณคอมไพล์ Unreal จาก Source Code ให้รัน Setup.sh แทน เนื่องจาก Clang ของระบบอาจไม่ตรงกับเวอร์ชันที่เอนจินต้องการ)
+Unreal is here, but it also needs Xcode.	พบ Unreal Engine แล้ว แต่ยังต้องติดตั้ง Xcode เพิ่มเติม
+About 60 GB, an Epic Games account, and Xcode.	ขนาดประมาณ 60 GB ต้องใช้บัญชี Epic Games และโปรแกรม Xcode
+File	ไฟล์
+View	มุมมอง
+Window	หน้าต่าง
+Help	ช่วยเหลือ
+Command palette	หน้าต่างคำสั่งด่วน
+Craft Anything on GitHub	Craft Anything บน GitHub
+Report a problem…	แจ้งปัญหาการใช้งาน…
+Quit Craft Anything	ออกจาก Craft Anything
+About Craft Anything	เกี่ยวกับ Craft Anything
+Services	บริการ
+Hide Craft Anything	ซ่อน Craft Anything
+Hide others	ซ่อนหน้าต่างอื่น
+Show all	แสดงทั้งหมด
+Close window	ปิดหน้าต่าง
+Full screen	เต็มหน้าจอ
+Zoom	ย่อ/ขยาย
+Bring all to front	นำหน้าต่างทั้งหมดมาไว้ด้านหน้า
+Drag to give the plan more or less room; double-click to reset	ลากเพื่อปรับขนาดพื้นที่แสดงแผนการทำงาน หรือดับเบิลคลิกเพื่อคืนค่าเริ่มต้น
+Copy the message	คัดลอกข้อความ
+Copy the version	คัดลอกเวอร์ชัน
+Choose what the builder's approvals get	เลือกว่าการอนุมัติของผู้สร้างจะได้อะไร
+Reading the web	อ่านเว็บ
+Other commands	คำสั่งอื่น
+Files outside the project	ไฟล์นอกโปรเจกต์
+Pushing and publishing	push และเผยแพร่
+Deleting outside the project	ลบไฟล์นอกโปรเจกต์
+System changes	การเปลี่ยนระบบ
+Other tools	เครื่องมืออื่น
+Allow	อนุญาต
+Ask	ถาม
+Refuse	ปฏิเสธ
+After /approvals, type a kind and allow, ask, refuse or default, like /approvals publish ask. Kinds: {kinds}.	หลัง /approvals พิมพ์ชนิด แล้วตามด้วย allow, ask, refuse หรือ default เช่น /approvals publish ask ชนิด: {kinds}
+There's no kind called {name}. Kinds: {kinds}.	ไม่มีชนิดชื่อ {name} ชนิด: {kinds}
+Approvals	การอนุมัติ
+In this project, {kind}: {choice}.	ในโปรเจกต์นี้ {kind}: {choice}
+Couldn't change the approvals:	เปลี่ยนการอนุมัติไม่ได้:
+What the builder may do without asking you, in this project.	สิ่งที่ตัวสร้างทำได้โดยไม่ถามในโปรเจกต์นี้
+Default follows Auto mode: with it on, what can be undone goes ahead and the rest is refused; with it off, the builder asks.	ค่าเริ่มต้นตามโหมดอัตโนมัติ: เปิดไว้จะทำสิ่งที่ย้อนกลับได้ต่อและปฏิเสธที่เหลือ ปิดไว้ตัวสร้างจะถาม
+Connecting to {name}… {seconds} s	กำลังเชื่อมต่อกับ {name}… {seconds} วินาที
+Stopped adding {name}.	หยุดเพิ่ม {name} แล้ว
+It isn't there any more, so {program} runs in its place.	ไม่มีอยู่ที่นั่นแล้ว จึงใช้ {program} แทน
+Use it	ใช้อันนี้
+
+# Native update checks and verified installation.
+ArtCraft Launcher manages this app's version. Change its version there.	ArtCraft Launcher จัดการเวอร์ชันของแอปนี้ โปรดเปลี่ยนเวอร์ชันที่นั่น
+Check again	ตรวจสอบอีกครั้ง
+Check for Updates	ตรวจสอบการอัปเดต
+Check for Updates…	ตรวจสอบการอัปเดต…
+Checking for updates…	กำลังตรวจสอบการอัปเดต…
+Couldn't check for updates: {error}	ตรวจสอบการอัปเดตไม่ได้: {error}
+Downloading and verifying the update…	กำลังดาวน์โหลดและตรวจสอบการอัปเดต…
+No installer is available for this platform.	ไม่มีตัวติดตั้งสำหรับแพลตฟอร์มนี้
+Releases	รุ่นที่เผยแพร่
+Save your work and stop running tasks before installing an update.	บันทึกงานและหยุดงานที่กำลังทำงานก่อนติดตั้งการอัปเดต
+The update failed: {error}	การอัปเดตล้มเหลว: {error}
+The update worker stopped unexpectedly. Try checking again.	กระบวนการอัปเดตหยุดโดยไม่คาดคิด โปรดลองตรวจสอบอีกครั้ง
+This installation is managed externally. Update it with its package manager or open Releases.	การติดตั้งนี้จัดการจากภายนอก โปรดอัปเดตผ่านตัวจัดการแพ็กเกจหรือเปิดรุ่นที่เผยแพร่
+Update and restart	อัปเดตและเริ่มใหม่
+Update ready. Restarting…	การอัปเดตพร้อมแล้ว กำลังเริ่มใหม่…
+Updated to {version}.	อัปเดตเป็น {version} แล้ว
+Use Releases or your package manager to update this installation.	ใช้รุ่นที่เผยแพร่หรือตัวจัดการแพ็กเกจเพื่ออัปเดตการติดตั้งนี้
+You're up to date.	คุณใช้เวอร์ชันล่าสุดแล้ว
+{version} is available.	มี {version} พร้อมใช้งานแล้ว
+
+1 model found	พบ 1 โมเดล
+Address	ที่อยู่
+Answered in {seconds} s	ตอบใน {seconds} วินาที
+Answered in {seconds} s: {reply}	ตอบใน {seconds} วินาที: {reply}
+Anthropic API	Anthropic API
+Any engine that speaks the OpenAI API, such as llama.cpp, or a hosted service with its key.	เอนจินใดก็ได้ที่ใช้ OpenAI API เช่น llama.cpp หรือบริการโฮสต์พร้อมคีย์ของมัน
+Coding agent	เอเจนต์เขียนโค้ด
+Custom LLM endpoint	ปลายทาง LLM แบบกำหนดเอง
+Custom endpoint	ปลายทางแบบกำหนดเอง
+Custom model	โมเดลแบบกำหนดเอง
+Custom model or alias…	โมเดลแบบกำหนดเองหรือชื่อแทน…
+Gemini API	Gemini API
+Installed: {reply}	ติดตั้งแล้ว: {reply}
+It lists no models yet.	ยังไม่มีโมเดลในรายการ
+Looking for models…	กำลังหาโมเดล…
+Name	ชื่อ
+OpenAI API	OpenAI API
+OpenRouter	OpenRouter
+Service	บริการ
+Test	ทดสอบ
+Test an AI	ทดสอบ AI
+Testing…	กำลังทดสอบ…
+Testing… a model that isn't loaded yet can take a minute	กำลังทดสอบ… โมเดลที่ยังไม่ได้โหลดอาจใช้เวลาหนึ่งนาที
+You can add a Claude, ChatGPT or OpenRouter key, a local model (llama.cpp, LM Studio) or an agent you already use, later in Settings → AI. A server by its address goes on the Custom endpoint tab.	เพิ่มคีย์ Claude, ChatGPT หรือ OpenRouter โมเดลในเครื่อง (llama.cpp, LM Studio) หรือเอเจนต์ที่ใช้อยู่ ทีหลังได้ในการตั้งค่า → AI เซิร์ฟเวอร์ที่เพิ่มด้วยที่อยู่อยู่ในแท็บปลายทางแบบกำหนดเอง
+e.g. Home server	เช่น เซิร์ฟเวอร์ที่บ้าน
+e.g. http://192.168.1.20:8080/v1	เช่น http://192.168.1.20:8080/v1
+if it needs one	ถ้าจำเป็น
+model name	ชื่อโมเดล
+{n} models found	พบ {n} โมเดล
+1 checkpoint found	พบ 1 เช็กพอยต์
+API-format workflow JSON, optional	JSON เวิร์กโฟลว์รูปแบบ API (ไม่บังคับ)
+Checkpoint	เช็กพอยต์
+ComfyUI address	ที่อยู่ ComfyUI
+ComfyUI workflow	เวิร์กโฟลว์ ComfyUI
+Looking for checkpoints…	กำลังหาเช็กพอยต์…
+No key needed; pictures are made on your server.	ไม่ต้องใช้คีย์ ภาพสร้างบนเซิร์ฟเวอร์ของคุณ
+Test ComfyUI	ทดสอบ ComfyUI
+Workflow	เวิร์กโฟลว์
+e.g. http://192.168.1.20:8188	เช่น http://192.168.1.20:8188
+on your server	บนเซิร์ฟเวอร์ของคุณ
+{n} checkpoints found	พบ {n} เช็กพอยต์
+Needs a ComfyUI address and checkpoint in Settings → Builds. Until then the game is built without them.	ต้องมีที่อยู่ ComfyUI และเช็กพอยต์ใน การตั้งค่า → บิลด์ ก่อนหน้านั้นเกมจะสร้างโดยไม่มีสิ่งเหล่านี้
+Showing {n}. Use the filter to find the rest.	กำลังแสดง {n} รายการ ใช้ตัวกรองเพื่อหาที่เหลือ
+Start fresh	เริ่มใหม่
+Forget a website sign-in	ลืมการลงชื่อเข้าใช้เว็บไซต์
+Sign in to a website	ลงชื่อเข้าใช้เว็บไซต์
+Some shared files could not be hard-linked and were copied instead ({size}).	ไฟล์ที่แชร์บางไฟล์สร้างฮาร์ดลิงก์ไม่ได้ จึงคัดลอกแทน ({size})
+This server lists several chat models. Choose one:	เซิร์ฟเวอร์นี้มีโมเดลแชตหลายตัว เลือกหนึ่งตัว:
+Choose a model	เลือกโมเดล
+Ghidra is analysing the original. Pausing doesn't stop it, so nothing is lost.	Ghidra กำลังวิเคราะห์ต้นฉบับ การหยุดชั่วคราวไม่ได้หยุดการวิเคราะห์ จึงไม่มีอะไรสูญหาย
+Stop the analysis	หยุดการวิเคราะห์
+Ghidra stays off for this project until your next request, which starts it again from the beginning. Until then, decompiling uses the built-in engine.	Ghidra จะปิดอยู่สำหรับโปรเจกต์นี้จนกว่าคุณจะส่งคำขอครั้งถัดไป ซึ่งจะเริ่มวิเคราะห์ใหม่ตั้งแต่ต้น ระหว่างนี้การดีคอมไพล์จะใช้เอนจินในตัว
+Stop Ghidra's analysis	หยุดการวิเคราะห์ของ Ghidra
+
+# Saved-builder notice: English until native-speaker review.
+The AI chosen for this project ({saved}) is turned off or no longer set up. {used} builds instead.	The AI chosen for this project ({saved}) is turned off or no longer set up. {used} builds instead.
