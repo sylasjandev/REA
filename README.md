@@ -19,7 +19,7 @@ cd REA
 ```
 
 สคริปต์ดึงซอร์ส Craft Anything เวอร์ชันที่ปักไว้ ใส่คำแปลไทยของเรา แล้วคอมไพล์แอปกับ CLI
-(`-Register` ลงทะเบียนกับ OpenCode / OpenClaw ให้ด้วย) คอมไพล์ใช้เวลานาน
+(`-Register` ลงทะเบียนกับทุกแอปที่พบ เช่น OpenCode, VS Code, OpenClaw ให้ด้วย) คอมไพล์ใช้เวลานาน
 
 ถ้ามี Craft Anything อยู่แล้วและอยากแค่เชื่อมกับเอเจนต์ ดู [INSTALL.th.md](INSTALL.th.md)
 

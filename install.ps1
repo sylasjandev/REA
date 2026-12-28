@@ -45,11 +45,13 @@ Copy-Item (Join-Path $Work 'target\release\craft-anything-cli.exe') $Dest -Force
 $Cli = Join-Path $Dest 'craft-anything-cli.exe'
 
 if ($Register) {
-    if (Get-Command opencode -ErrorAction SilentlyContinue) { & $Cli setup --client opencode --yes }
+    # ลงทะเบียนกับทุกแอปที่ตรวจพบ (OpenCode, VS Code, Claude Code, Codex, Cursor ฯลฯ) ดูแผนก่อนแล้วค่อยเขียน
+    & $Cli setup --all-detected --dry-run --format text
+    & $Cli setup --all-detected --yes
+    # OpenClaw ยังไม่อยู่ใน setup ของ upstream จึงลงทะเบียนด้วยคำสั่งของมันเอง
     if (Get-Command openclaw -ErrorAction SilentlyContinue) {
         $json = @{ command = $Cli; args = @('mcp') } | ConvertTo-Json -Compress
         openclaw mcp set craft-anything $json
     }
-}
-Write-Host "เสร็จแล้ว: $Cli"
+}Write-Host "เสร็จแล้ว: $Cli"
 Write-Host 'เพิ่มโฟลเดอร์นี้เข้า PATH ถ้าต้องการเรียก craft-anything-cli จากที่อื่น'

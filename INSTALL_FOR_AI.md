@@ -9,7 +9,7 @@
    .\install.ps1 -Register
    ```
    - `-NoBuild` ถ้าแค่ต้องการเตรียมซอร์ส
-   - `-Register` ลงทะเบียน MCP กับ OpenCode / OpenClaw ที่พบในเครื่อง
+   - `-Register` ลงทะเบียน MCP กับทุกแอปที่พบ (OpenCode, VS Code, OpenClaw ฯลฯ) แสดงแผนก่อนเขียน
 4. ตรวจผล: `craft-anything-cli doctor` แล้วบอกผู้ใช้ให้รีสตาร์ต OpenCode หรือ Gateway ของ OpenClaw
 5. นำ [AGENTS.md](AGENTS.md) ไปวางในโปรเจกต์ที่ผู้ใช้ต้องการ ถ้าผู้ใช้ขอ
 
