@@ -26,7 +26,11 @@ git -C $Work fetch -q --depth 1 origin $Sha
 git -C $Work checkout -q FETCH_HEAD
 
 Write-Host '2/4 วางไฟล์แปลไทย'
-Copy-Item $Tsv (Join-Path $Work 'crates\ui-egui\src\i18n\th\core.tsv') -Force
+# แปลงเป็น LF (git บน Windows อาจแปลงเป็น CRLF ทำให้คำแปลมีตัว \r ติด)
+$text = [IO.File]::ReadAllText($Tsv) -replace "`r`n", "`n"
+$dst = Join-Path $Work 'crates\ui-egui\src\i18n\th\core.tsv'
+[IO.File]::WriteAllText($dst, $text, (New-Object Text.UTF8Encoding($false)))
+
 
 if ($NoBuild) { Write-Host "เสร็จ (ไม่คอมไพล์) ซอร์สอยู่ที่ $Work"; return }
 
